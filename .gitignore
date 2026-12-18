@@ -1,0 +1,15 @@
+# MATLAB editor backups and local scratch outputs
+*.asv
+*.m~
+*.autosave
+*.mex*
+/slprj/
+/codegen/
+/trial*/
+
+# Local editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

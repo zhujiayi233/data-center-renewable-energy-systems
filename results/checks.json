@@ -1,0 +1,9 @@
+{
+  "case9_voltage_difference_pu": 1.1846645488715342E-11,
+  "case9_loss_MW": 4.954701589222914,
+  "case9_bus9_pu": 0.95762104042990392,
+  "full_cycle_AC_MWh": 153.60000000000008,
+  "status": "PASS",
+  "max_balance_error_MW": 4.5210164500986139E-9,
+  "max_day_energy_error_MWh": 3.3750779948604759E-13
+}

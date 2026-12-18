@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光储并网研究 · MATLAB | PV + BESS</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172e45;font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;background:#f4f6f6}
+main{max-width:1090px;margin:auto;background:white;padding:clamp(18px,4vw,52px)} header{border-top:5px solid #006d63;padding-top:18px}
+small,.eyebrow{font-size:13px;color:#53697c}.eyebrow{font-weight:700;color:#006d63;letter-spacing:1.3px}
+h1{font-size:clamp(26px,3vw,38px);line-height:1.35;margin:.4em 0 .35em;letter-spacing:-.5px}
+h2{margin:0;font-size:23px;line-height:1.45}h3{font-size:18px;margin:22px 0 8px}p{margin:8px 0 14px}
+section{margin:30px 0;border-top:1px solid #bfcfd1;padding-top:23px}
+.num{color:#00796b;font:600 16px Consolas,monospace;margin-right:14px}
+.flex{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+button,select{font:inherit;font-size:15px;padding:6px 15px;color:#1d4d54;background:white;border:1px solid #aac4c1;border-radius:5px;cursor:pointer}
+button[aria-pressed=true]{background:#006d63;color:white;border-color:#006d63}button+button{margin-left:4px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-block:1px solid #c5d4d7;margin:20px 0;padding:14px 0}
+.metrics b{display:block;font-size:clamp(21px,2.6vw,33px);color:#006d63;line-height:1.35;font-variant-numeric:tabular-nums}
+.metrics span{font-size:15px;font-weight:500;color:#516474}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:15px}
+td,th{padding:9px 12px;border-bottom:1px solid #dde5e8}th{background:#edf3f5;color:#304c63;font-size:14px}td:first-child,th:first-child{text-align:left}
+tr.mark{background:#e9f6f2;color:#006859}img{display:block;width:100%;margin:24px auto 6px}strong{color:#006d63}
+.callout{border-left:3px solid #108676;background:#eef7f4;padding:12px 17px;margin-top:16px}
+.diagram{width:100%;min-width:710px;display:block;background:#f4f8fa;margin:16px 0 0}a{color:#046958}footer{font-size:14px;color:#4f6174}
+@media(max-width:600px){.metrics{gap:9px}.metrics small{display:block;min-height:42px}.metrics span{display:block;font-size:12px}body{font-size:15px}}
+@media print{main{padding:0}section{break-before:page}table,img,.callout{break-inside:avoid}button[aria-pressed=false]{display:none}}
+</style>
+<main>
+<header>
+<div class="eyebrow">POWER SYSTEM STUDIES　 /　 MATLAB　 /　 132 kV</div>
+<h1 id="title"></h1>
+<p>午间光伏出力超过送出上限时，电池能把多少电量移到晚上？一回线路退出后，剩余线路会不会过载？</p>
+<small>公开测试网扩展算例　·　合成光伏与负荷曲线　·　稳态分析，未使用现场数据</small>
+<div class="scroll"><svg class="diagram" viewBox="0 0 960 139" role="img" aria-label="电网从9号母线经降压变压器到10号母线，经双回线至11号并网点，再经主变到12号光储母线">
+<g stroke="#234a64" fill="none" stroke-width="2.3">
+<path d="M38 69H157M202 69H280M280 47H467M280 91H467M467 69H565M610 69H698M698 44H790M698 94H790"/>
+<path stroke-width="5" d="M70 47V91M280 33V105M467 33V105M698 30V108"/>
+<circle cx="174" cy="69" r="17"/><circle cx="185" cy="69" r="17"/>
+<circle cx="582" cy="69" r="17"/><circle cx="593" cy="69" r="17"/>
+</g>
+<g text-anchor="middle" font-size="15" fill="#213c54" font-weight="600">
+<text x="70" y="29">9 · 电网</text><text x="70" y="117">345 kV</text><text id="tg" x="180" y="107"></text>
+<text x="280" y="23">10</text><text x="280" y="125">132 kV</text>
+<text x="375" y="37">A</text><text x="375" y="83">B</text><text id="tl" x="375" y="115"></text>
+<text x="467" y="23" fill="#00766c">11 · 并网点</text><text x="467" y="125">132 kV</text><text id="tp" x="587" y="107"></text>
+<text x="698" y="23">12 · 集电</text><text x="698" y="125">33 kV</text>
+<rect x="790" y="22" width="150" height="43" rx="5" fill="#fff0d4"/><text x="865" y="49" id="pv"></text>
+<rect x="790" y="73" width="150" height="43" rx="5" fill="#d9efe9"/><text x="865" y="100" id="bat"></text>
+</g></svg></div>
+</header>
+<section style="break-before:auto">
+<div class="flex"><h2><span class="num">01</span>白天充电，傍晚送出</h2>
+<div><button id="clear">晴天</button><button id="cloudy">多云</button></div></div>
+<div class="metrics" id="metrics"></div>
+<p id="policy"></p>
+<div class="scroll"><table><thead><tr><th>方案</th><th>弃光 MWh</th><th>最高 SOC</th><th>晚间上网 MWh</th><th>全天上网 MWh</th></tr></thead><tbody id="daily"></tbody></table></div>
+<div class="callout" id="ledger"></div>
+<img alt="MATLAB 对比两种天气下光伏、充放电与电池存量" src="data:image/png;base64,@@dispatch@@">
+<small>两列分别为晴天和多云。储能功率为负表示充电，正值表示放电。两天均从同一初始荷电状态独立运行。</small>
+</section>
+<section>
+<div class="flex"><h2><span class="num">02</span>单一故障下的电压与线路负载</h2>
+<label>退出设备　<select id="event"></select></label></div>
+<p>选取晴天正午附近的出力，系统负荷固定为 315 MW。每次退出一个元件，常规机组重新分配有功，再求稳态交流潮流。</p>
+<div class="scroll"><table><thead><tr><th>方案</th><th>并网点 pu</th><th>全网最低 pu</th><th>132 kV 线最高负载率</th><th>PCS 无功 MVAr</th><th>筛查结果</th></tr></thead><tbody id="eventTable"></tbody></table></div>
+<div id="flags" class="callout"></div>
+<h3>在哪里补偿无功？</h3>
+<p id="local"></p>
+<img alt="MATLAB 单支路退出、电压负荷扫描与无功补偿" src="data:image/png;base64,@@network@@">
+<small>图中虚线为假设筛查值。右上图逐步提高总负荷，左下图只含场站仍在线的工况。静态曲线不能确定电压崩溃点或故障穿越能力。</small>
+</section>
+<section>
+<h2><span class="num">03</span>储能利用率如何随送出上限变化？</h2>
+<p>同一晴天，改变集电母线送出上限，保持电池功率、容量和晚间窗口不变。这里仅做能量比较，不逐档重跑事故潮流。</p>
+<div class="scroll"><table><thead><tr><th>上限 MW</th><th>无储能弃光 MWh</th><th>有储能弃光 MWh</th><th>晚间放电 MWh</th><th>最高 SOC</th></tr></thead><tbody id="sweep"></tbody></table></div>
+<h3>132 kV 并网点三相短路估算</h3>
+<p id="fault"></p>
+<div class="scroll"><table><thead><tr><th>发电机次暂态电抗倍数</th><th>双回运行 kA</th><th>单回运行 kA</th></tr></thead><tbody id="sc"></tbody></table></div>
+</section>
+<footer>
+<b>使用范围</b>　教学和求职作品集。短路模型只计上级电网正序电源，忽略逆变器贡献、负荷和线路充电。请勿用本算例选断路器、整定保护或宣称符合电网规范。
+<p id="tests"></p>基础网络数据来自 <a href="https://matpower.org/docs/ref/matpower6.0/case9.html">MATPOWER 6.0 case9</a>。新增设备、运行阈值和两天曲线均为示例假设。
+</footer>
+</main>
+<script>
+const o=@@DATA@@,c=o.config,$=id=>document.getElementById(id);
+const f=(x,n=1)=>x==null?'—':Number(x).toFixed(n), row=(v,on=false)=>'<tr'+(on?' class="mark"':'')+'>'+v.map(i=>'<td>'+i+'</td>').join('')+'</tr>';
+const names={raw:'光伏不限发',capped:'仅限发',shift:'限额 + 储能移峰',shift_Q:'移峰 + 无功调压'};
+$('title').textContent=c.pvMW+' MW 光伏与 '+c.bessMW+' MW / '+c.bessMWh+' MWh 储能并网研究';
+$('tg').textContent=c.gridTransformer[0]+' MVA';$('tp').textContent=c.plantTransformer[0]+' MVA';$('tl').textContent='各 '+c.lineMVA+' MVA';
+$('pv').textContent='光伏 '+c.pvMW+' MW';$('bat').textContent='储能 '+c.bessMW+' MW';
+function day(w){
+for(let id of ['clear','cloudy'])$(id).setAttribute('aria-pressed',id===w);
+let data=o.daily.filter(x=>x.Weather===w),a=data[1],b=data[2];
+$('metrics').innerHTML=[['可发光伏电量',a.Available_MWh],['储能吸收的弃光',b.ChargeAC_MWh],['并网点新增上网电量',b.POI_MWh-a.POI_MWh]].map(([l,v])=>'<div><small>'+l+'</small><b>'+f(v)+' <span>MWh</span></b></div>').join('');
+$('policy').textContent='以 33 kV 集电侧 '+c.limitMW+' MW 为上限，电池只吸收超额光伏，'+c.evening[0]+':00 至 '+c.evening[1]+':00 均匀放电。上网电量取自 132 kV 并网点，已扣除场站主变损耗。';
+$('daily').innerHTML=data.map(x=>row([names[x.Mode],f(x.Curtailed_MWh),x.Mode.startsWith('shift')?f(x.MaxSOC_pct)+'%':'—',f(x.EveningPOI_MWh),f(x.POI_MWh)],x.Mode==='shift')).join('');
+$('ledger').textContent='储能交流侧充入 '+f(b.ChargeAC_MWh)+' MWh，放出 '+f(b.DischargeAC_MWh)+' MWh，转换损耗 '+f(b.BESSLoss_MWh)+' MWh。晚间平均放电功率 '+f(b.DischargeAC_MWh/(c.evening[1]-c.evening[0]))+' MW，日末 SOC 回到 '+f(b.FinalSOC_pct)+'%。';
+}
+$('clear').onclick=()=>day('clear'); $('cloudy').onclick=()=>day('cloudy'); day('clear');
+const e=$('event');for(let k of new Set(o.n1.map(x=>x.Outage)))e.add(new Option(k==='intact'?'正常运行':k,k));
+function reason(x){
+let s=[];if(!x.PlantOnline)s.push('场站解列');if(!x.VoltageWithinBand)s.push('电压越限');if(x.MaxBranch_pct>100.000001)s.push('过载');if(!x.GenWithinLimits)s.push('机组越限');return s.join('、')||'通过';
+}
+function show(){
+$('eventTable').innerHTML=o.n1.filter(x=>x.Outage===e.value).map(x=>row([names[x.Mode],f(x.POI_pu,3),f(x.MinV_pu,3)+' · #'+x.MinVBus,x.Max132Line_pct==null?'—':f(x.Max132Line_pct)+'%',f(x.PCS_MVAr),reason(x)],x.Mode==='shift_Q')).join('');
+}
+e.value='132-A'; e.onchange=show; show();
+let all=o.n1.filter(x=>x.Mode==='shift_Q'&&x.Outage!=='intact'), bad=all.filter(x=>!x.ScreenOK);
+$('flags').textContent='移峰并调压时，'+all.length+' 项退出工况中有 '+bad.length+' 项未通过筛查。'+bad.map(x=>x.Outage+'（'+reason(x)+'）').join('、')+'。线路降载来自限制送出功率，电池可把部分限发电量留到晚上。';
+let b=o.shunt.find(x=>x.BothVoltagesInBand);
+$('local').textContent='4–5 线路退出时，启用场站调压后 5 号母线电压为 '+f(o.shunt[0].Bus5_outage_pu,3)+' pu。'+(b?'在扫描的档位中，5 号母线配置 '+b.ShuntRating_MVAr+' MVAr 并联补偿后电压达到 '+f(b.Bus5_outage_pu,3)+' pu，同时轻载工况最高电压为 '+f(b.MaxV_light_pu,3)+' pu。':'本次扫描中没有同时满足两个工况的档位。')+'这里只检查该故障和一个轻载点。';
+$('sweep').innerHTML=o.caps.map(x=>row([x.Limit_MW,f(x.CurtailPV_MWh),f(x.CurtailBESS_MWh),f(x.DischargeAC_MWh),f(x.MaxSOC_pct)+'%'],x.Limit_MW===c.limitMW)).join('');
+let fa=o.fault.filter(x=>x.Outage==='intact'),fb=o.fault.filter(x=>x.Outage==='132-A');
+$('fault').textContent='采用 1 pu 电压和等值阻抗，比较不同电源强度。单位倍数下，发电机次暂态电抗分别假设为 '+c.genXd.join('、')+' pu，基准容量 100 MVA。';
+$('sc').innerHTML=fa.map((x,i)=>row([f(x.Xd_multiplier,2),f(x.Fault_kA,3),f(fb[i].Fault_kA,3)],x.Xd_multiplier===1)).join('');
+$('tests').textContent='求解器自检 '+o.tests.status+'　·　9 节点两种算法最大电压差 '+o.tests.case9_voltage_difference_pu.toExponential(2)+' pu　·　运行与事故表最大有功不平衡 '+o.tests.max_balance_error_MW.toExponential(2)+' MW';
+</script></html>
