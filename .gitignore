@@ -13,3 +13,7 @@
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# PowerFactory Python scripts
+/powerfactory/__pycache__/
+/powerfactory/*.pyc

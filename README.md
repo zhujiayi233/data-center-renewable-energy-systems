@@ -2,6 +2,10 @@
 
 **[English technical report](STUDY.en.md)** · [Daily results](results/summary.csv) · [N−1 results](results/outages.csv)
 
+**[PowerFactory 2024 工程与复算指南](powerfactory/README.md)** · [下载 PFD](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/powerfactory/PV100_BESS50_200_132kV.pfd) · [12 个工况结果](powerfactory/results/cases.csv)
+
+The [PowerFactory model](powerfactory/) includes 12 study cases and three 24-hour dispatch runs. With circuit A out of service, charging at 30 MW reduces circuit B's current loading from 127.2% to 87.8%. The [cross-check](powerfactory/results/crosscheck.csv) uses the same MVA-based loading measure as MATLAB for nine matching cases.
+
 This MATLAB study connects a 100 MW solar plant and a 50 MW / 200 MWh battery to a 132 kV grid. With a 70 MW collector export cap, storage recovered 116 MWh of net export on a synthetic clear day. Ten of thirteen single-branch outages passed the screening criteria. The study uses an extended nine-bus test network and synthetic profiles.
 
 在 132 kV 并网点比较四种运行方案，观察弃光、储能荷电状态（SOC）、线路负载率和母线电压。已在 Windows 版 MATLAB R2026b 上运行。只需基础 MATLAB，求解器、算例数据与合成曲线都在本目录内。

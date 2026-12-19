@@ -1,0 +1,14 @@
+Imported: PV100 BESS50-200 - 132kV Default case: 01 Noon - charge 30 MW
+01 Noon - charge 30 MW OK
+02 Noon - PV only 100 MW OK
+03 Noon - curtail 30 MW OK
+04 Evening - discharge 50 MW OK
+05 Grid - charge 50 MW OK
+06 N-1 A off - PV only OK
+07 N-1 A off - charge OK
+08 N-1 B off - charge OK
+09 POI V control - charge OK
+10 N-1 A off - POI V control OK
+11 N-1 4-5 off - POI V control OK
+12 N-1 4-5 off - C5 on OK
+12 of 12 cases verified in PowerFactory 24.0.2

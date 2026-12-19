@@ -1,5 +1,13 @@
 *.csv text eol=crlf
 *.png binary
 *.mat binary
+*.pfd binary
+/powerfactory/*.md text eol=lf
+/powerfactory/*.py text eol=lf
+/powerfactory/results/*.svg text eol=lf
+/powerfactory/results/*.txt text eol=lf
+/powerfactory/report.html text eol=lf linguist-generated=true
+/powerfactory/results/** linguist-generated=true
+/powerfactory/data/** linguist-generated=true
 /report.html linguist-generated=true
 /results/** linguist-generated=true
