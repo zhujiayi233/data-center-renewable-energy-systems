@@ -1,0 +1,1442 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg baseProfile='full' height='100.000000%' version='1.1' viewBox='0.000000 0.000000 1753.000000 1240.000000' width='100.000000%' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'>
+
+
+  <defs>
+    <clipPath id='clipPath-01'>
+      <polygon points='0.000000 1240.157480, 0.000000 0.000000, 1753.937008 0.000000, 1753.937008 1240.157480' />
+    </clipPath>
+  </defs>
+
+  <g clip-path='url(#clipPath-01)'>
+    <g id='Page Layer'>
+      <polygon fill='#ffffff' points='0.500000 0.500000, 0.500000 1239.500000, 1752.500000 1239.500000, 1752.500000 0.500000' stroke='#808080' stroke-width='1.000000' />
+    </g>
+    <g id='Net elements'>
+      <g id='UAE - Dual Campus\B DG x12.ElmSym'>
+        <polyline fill='none' points='1576.113634 374.630940, 1576.113634 503.814006' stroke='#808080' stroke-width='1.000000' />
+        <polyline fill='none' points='1576.113634 374.660467, 1576.113634 363.004759' stroke='#808080' stroke-width='1.000000' />
+        <ellipse cx='1576.113634' cy='348.794327' fill='none' rx='14.210565' ry='14.209842' stroke='#808080' stroke-width='1.000000' />
+        <text fill='#808080' font-family='Arial' font-size='15.599465' text-anchor='start' x='1569.613634' y='356.326045'>G</text>
+        <text fill='#808080' font-family='Arial' font-size='15.599465' text-anchor='start' x='1570.613634' y='347.281163'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\B GT2.ElmSym'>
+        <polyline fill='none' points='1485.680884 374.630940, 1485.680884 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1485.680884 374.660467, 1485.680884 363.004759' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1485.680884' cy='348.794327' fill='none' rx='14.210565' ry='14.209842' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='15.599465' text-anchor='start' x='1479.180884' y='356.326045'>G</text>
+        <text fill='#000000' font-family='Arial' font-size='15.599465' text-anchor='start' x='1480.180884' y='347.281163'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\B GT1.ElmSym'>
+        <polyline fill='none' points='1408.167099 374.630940, 1408.167099 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1408.167099 374.660467, 1408.167099 363.004759' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1408.167099' cy='348.794327' fill='none' rx='14.210565' ry='14.209842' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='15.599465' text-anchor='start' x='1401.667099' y='356.326045'>G</text>
+        <text fill='#000000' font-family='Arial' font-size='15.599465' text-anchor='start' x='1402.667099' y='347.281163'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\B PV3.ElmGenstat'>
+        <polyline fill='none' points='1201.463672 374.630940, 1201.463672 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1201.463672 374.660467, 1201.463672 373.597475' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1201.463672 373.597475, 1201.463672 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1213.275296 365.329759, 1189.652047 365.329759, 1189.652047 332.258894, 1213.275296 332.258894, 1213.275296 365.329759, 1201.463672 351.747083, 1189.652047 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1201.463672 374.660467, 1201.463672 365.329759' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B PV2.ElmGenstat'>
+        <polyline fill='none' points='1123.949886 374.630940, 1123.949886 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1123.949886 374.660467, 1123.949886 373.597475' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1123.949886 373.597475, 1123.949886 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1135.761511 365.329759, 1112.138262 365.329759, 1112.138262 332.258894, 1135.761511 332.258894, 1135.761511 365.329759, 1123.949886 351.747083, 1112.138262 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1123.949886 374.660467, 1123.949886 365.329759' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B PV1.ElmGenstat'>
+        <polyline fill='none' points='1033.517137 374.630940, 1033.517137 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1033.517137 374.660467, 1033.517137 373.597475' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1033.517137 373.597475, 1033.517137 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1045.328761 365.329759, 1021.705512 365.329759, 1021.705512 332.258894, 1045.328761 332.258894, 1045.328761 365.329759, 1033.517137 351.747083, 1021.705512 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1033.517137 374.660467, 1033.517137 365.329759' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B B4.ElmGenstat'>
+        <polyline fill='none' points='1253.139528 1007.627962, 1253.139528 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1253.139528 1007.598434, 1253.139528 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1253.139528' cy='1033.464575' fill='none' rx='16.535684' ry='16.534842' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1253.139528 1021.063001, 1253.139528 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1242.509066 1030.511819, 1263.769990 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1260.226503 1022.834654, 1260.226503 1027.559064' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1257.864178 1025.196859, 1262.588828 1025.196859' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1257.864178 1041.732291, 1262.588828 1041.732291' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1248.414879 1036.417331, 1257.864178 1036.417331' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1253.139528 1036.417331, 1253.139528 1045.275598' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1257.273597 1016.929143, 1257.273597 1008.661427, 1249.005460 1008.661427, 1249.005460 1016.929143, 1257.273597 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1253.730110 1013.976387, 1256.092434 1013.976387' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1253.730110 1015.157489, 1256.092434 1015.157489' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='6.685485' text-anchor='start' x='1248.663075' y='1013.402720'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\B B3.ElmGenstat'>
+        <polyline fill='none' points='1162.706779 1007.627962, 1162.706779 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1162.706779 1007.598434, 1162.706779 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1162.706779' cy='1033.464575' fill='none' rx='16.535684' ry='16.534842' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1162.706779 1021.063001, 1162.706779 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1152.076317 1030.511819, 1173.337241 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1169.793754 1022.834654, 1169.793754 1027.559064' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1167.431429 1025.196859, 1172.156078 1025.196859' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1167.431429 1041.732291, 1172.156078 1041.732291' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1157.982129 1036.417331, 1167.431429 1036.417331' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1162.706779 1036.417331, 1162.706779 1045.275598' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1166.840847 1016.929143, 1166.840847 1008.661427, 1158.572710 1008.661427, 1158.572710 1016.929143, 1166.840847 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1163.297360 1013.976387, 1165.659685 1013.976387' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1163.297360 1015.157489, 1165.659685 1015.157489' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='6.685485' text-anchor='start' x='1158.230326' y='1013.402720'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\B B2.ElmGenstat'>
+        <polyline fill='none' points='1072.274029 1007.627962, 1072.274029 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1072.274029 1007.598434, 1072.274029 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1072.274029' cy='1033.464575' fill='none' rx='16.535684' ry='16.534842' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1072.274029 1021.063001, 1072.274029 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1061.643567 1030.511819, 1082.904491 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1079.361004 1022.834654, 1079.361004 1027.559064' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1076.998679 1025.196859, 1081.723329 1025.196859' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1076.998679 1041.732291, 1081.723329 1041.732291' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1067.549380 1036.417331, 1076.998679 1036.417331' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1072.274029 1036.417331, 1072.274029 1045.275598' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1076.408098 1016.929143, 1076.408098 1008.661427, 1068.139961 1008.661427, 1068.139961 1016.929143, 1076.408098 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1072.864611 1013.976387, 1075.226936 1013.976387' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1072.864611 1015.157489, 1075.226936 1015.157489' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='6.685485' text-anchor='start' x='1067.797576' y='1013.402720'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\B B1.ElmGenstat'>
+        <polyline fill='none' points='981.841280 1007.627962, 981.841280 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='981.841280 1007.598434, 981.841280 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='981.841280' cy='1033.464575' fill='none' rx='16.535684' ry='16.534842' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='981.841280 1021.063001, 981.841280 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='971.210818 1030.511819, 992.471742 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='988.928255 1022.834654, 988.928255 1027.559064' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='986.565930 1025.196859, 991.290580 1025.196859' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='986.565930 1041.732291, 991.290580 1041.732291' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='977.116630 1036.417331, 986.565930 1036.417331' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='981.841280 1036.417331, 981.841280 1045.275598' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='985.975349 1016.929143, 985.975349 1008.661427, 977.707211 1008.661427, 977.707211 1016.929143, 985.975349 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='982.431861 1013.976387, 984.794186 1013.976387' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='982.431861 1015.157489, 984.794186 1015.157489' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='6.685485' text-anchor='start' x='977.364827' y='1013.402720'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\B Aux2.ElmLod'>
+        <polyline fill='none' points='1640.708455 1007.627962, 1640.708455 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1640.708455 1027.005127, 1640.708455 1007.598434' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1632.954123 1027.005127, 1648.462786 1027.005127, 1640.708455 1046.385834, 1632.954123 1027.005127' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B IT2.ElmLod'>
+        <polyline fill='none' points='1563.194669 1007.627962, 1563.194669 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1563.194669 1027.005127, 1563.194669 1007.598434' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1555.440338 1027.005127, 1570.949001 1027.005127, 1563.194669 1046.385834, 1555.440338 1027.005127' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BL2b.ElmTr2'>
+        <polyline fill='none' points='1640.708455 645.915378, 1640.708455 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1640.708455 697.588604, 1640.708455 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1640.708455 645.885850, 1640.708455 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1640.708455' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1640.708455' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1640.708455 697.618132, 1640.708455 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BL2a.ElmTr2'>
+        <polyline fill='none' points='1563.194669 645.915378, 1563.194669 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1563.194669 697.588604, 1563.194669 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1563.194669 645.885850, 1563.194669 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1563.194669' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1563.194669' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1563.194669 697.618132, 1563.194669 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B Aux1.ElmLod'>
+        <polyline fill='none' points='1446.923992 1007.627962, 1446.923992 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1446.923992 1027.005127, 1446.923992 1007.598434' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1439.169660 1027.005127, 1454.678323 1027.005127, 1446.923992 1046.385834, 1439.169660 1027.005127' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B IT1.ElmLod'>
+        <polyline fill='none' points='1369.410206 1007.627962, 1369.410206 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1369.410206 1027.005127, 1369.410206 1007.598434' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1361.655875 1027.005127, 1377.164538 1027.005127, 1369.410206 1046.385834, 1361.655875 1027.005127' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BL1b.ElmTr2'>
+        <polyline fill='none' points='1446.923992 645.915378, 1446.923992 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1446.923992 697.588604, 1446.923992 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1446.923992 645.885850, 1446.923992 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1446.923992' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1446.923992' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1446.923992 697.618132, 1446.923992 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BL1a.ElmTr2'>
+        <polyline fill='none' points='1369.410206 645.915378, 1369.410206 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1369.410206 697.588604, 1369.410206 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1369.410206 645.885850, 1369.410206 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1369.410206' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1369.410206' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1369.410206 697.618132, 1369.410206 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BS2.ElmTr2'>
+        <polyline fill='none' points='1188.544707 645.915378, 1188.544707 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1188.544707 697.588604, 1188.544707 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1188.544707 645.885850, 1188.544707 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1188.544707' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1188.544707' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1188.544707 697.618132, 1188.544707 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BS1.ElmTr2'>
+        <polyline fill='none' points='1020.598173 645.915378, 1020.598173 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1020.598173 697.588604, 1020.598173 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1020.598173 645.885850, 1020.598173 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1020.598173' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1020.598173' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1020.598173 697.618132, 1020.598173 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BT2.ElmTr2'>
+        <polyline fill='none' points='1343.572278 310.039407, 1343.572278 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1343.572278 361.712633, 1343.572278 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1343.572278 310.009879, 1343.572278 311.592557' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1343.572278' cy='327.088324' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1343.572278' cy='344.663717' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1343.572278 361.742161, 1343.572278 360.159484' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BT1.ElmTr2'>
+        <polyline fill='none' points='1266.058493 310.039407, 1266.058493 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1266.058493 361.712633, 1266.058493 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1266.058493 310.009879, 1266.058493 311.592557' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1266.058493' cy='327.088324' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1266.058493' cy='344.663717' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1266.058493 361.742161, 1266.058493 360.159484' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A DG x12.ElmSym'>
+        <polyline fill='none' points='710.543032 374.630940, 710.543032 503.814006' stroke='#808080' stroke-width='1.000000' />
+        <polyline fill='none' points='710.543032 374.660467, 710.543032 363.004759' stroke='#808080' stroke-width='1.000000' />
+        <ellipse cx='710.543032' cy='348.794327' fill='none' rx='14.210565' ry='14.209842' stroke='#808080' stroke-width='1.000000' />
+        <text fill='#808080' font-family='Arial' font-size='15.599465' text-anchor='start' x='704.043032' y='356.326045'>G</text>
+        <text fill='#808080' font-family='Arial' font-size='15.599465' text-anchor='start' x='705.043032' y='347.281163'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\A GT2.ElmSym'>
+        <polyline fill='none' points='620.110282 374.630940, 620.110282 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='620.110282 374.660467, 620.110282 363.004759' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='620.110282' cy='348.794327' fill='none' rx='14.210565' ry='14.209842' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='15.599465' text-anchor='start' x='613.610282' y='356.326045'>G</text>
+        <text fill='#000000' font-family='Arial' font-size='15.599465' text-anchor='start' x='614.610282' y='347.281163'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\A GT1.ElmSym'>
+        <polyline fill='none' points='542.596497 374.630940, 542.596497 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='542.596497 374.660467, 542.596497 363.004759' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='542.596497' cy='348.794327' fill='none' rx='14.210565' ry='14.209842' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='15.599465' text-anchor='start' x='536.096497' y='356.326045'>G</text>
+        <text fill='#000000' font-family='Arial' font-size='15.599465' text-anchor='start' x='537.096497' y='347.281163'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\A PV3.ElmGenstat'>
+        <polyline fill='none' points='335.893069 374.630940, 335.893069 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='335.893069 374.660467, 335.893069 373.597475' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='335.893069 373.597475, 335.893069 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='347.704694 365.329759, 324.081445 365.329759, 324.081445 332.258894, 347.704694 332.258894, 347.704694 365.329759, 335.893069 351.747083, 324.081445 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='335.893069 374.660467, 335.893069 365.329759' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A PV2.ElmGenstat'>
+        <polyline fill='none' points='258.379284 374.630940, 258.379284 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='258.379284 374.660467, 258.379284 373.597475' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='258.379284 373.597475, 258.379284 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='270.190909 365.329759, 246.567660 365.329759, 246.567660 332.258894, 270.190909 332.258894, 270.190909 365.329759, 258.379284 351.747083, 246.567660 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='258.379284 374.660467, 258.379284 365.329759' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A PV1.ElmGenstat'>
+        <polyline fill='none' points='167.946535 374.630940, 167.946535 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='167.946535 374.660467, 167.946535 373.597475' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='167.946535 373.597475, 167.946535 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='179.758159 365.329759, 156.134910 365.329759, 156.134910 332.258894, 179.758159 332.258894, 179.758159 365.329759, 167.946535 351.747083, 156.134910 365.329759' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='167.946535 374.660467, 167.946535 365.329759' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A B4.ElmGenstat'>
+        <polyline fill='none' points='387.568926 1007.627962, 387.568926 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='387.568926 1007.598434, 387.568926 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='387.568926' cy='1033.464575' fill='none' rx='16.535684' ry='16.534842' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='387.568926 1021.063001, 387.568926 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='376.938464 1030.511819, 398.199388 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='394.655901 1022.834654, 394.655901 1027.559064' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='392.293576 1025.196859, 397.018226 1025.196859' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='392.293576 1041.732291, 397.018226 1041.732291' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='382.844277 1036.417331, 392.293576 1036.417331' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='387.568926 1036.417331, 387.568926 1045.275598' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='391.702995 1016.929143, 391.702995 1008.661427, 383.434858 1008.661427, 383.434858 1016.929143, 391.702995 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='388.159508 1013.976387, 390.521832 1013.976387' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='388.159508 1015.157489, 390.521832 1015.157489' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='6.685485' text-anchor='start' x='383.092473' y='1013.402720'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\A B3.ElmGenstat'>
+        <polyline fill='none' points='297.136177 1007.627962, 297.136177 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='297.136177 1007.598434, 297.136177 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='297.136177' cy='1033.464575' fill='none' rx='16.535684' ry='16.534842' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='297.136177 1021.063001, 297.136177 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='286.505715 1030.511819, 307.766639 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='304.223151 1022.834654, 304.223151 1027.559064' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='301.860827 1025.196859, 306.585476 1025.196859' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='301.860827 1041.732291, 306.585476 1041.732291' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='292.411527 1036.417331, 301.860827 1036.417331' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='297.136177 1036.417331, 297.136177 1045.275598' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='301.270245 1016.929143, 301.270245 1008.661427, 293.002108 1008.661427, 293.002108 1016.929143, 301.270245 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='297.726758 1013.976387, 300.089083 1013.976387' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='297.726758 1015.157489, 300.089083 1015.157489' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='6.685485' text-anchor='start' x='292.659724' y='1013.402720'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\A B2.ElmGenstat'>
+        <polyline fill='none' points='206.703427 1007.627962, 206.703427 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='206.703427 1007.598434, 206.703427 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='206.703427' cy='1033.464575' fill='none' rx='16.535684' ry='16.534842' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='206.703427 1021.063001, 206.703427 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='196.072965 1030.511819, 217.333889 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='213.790402 1022.834654, 213.790402 1027.559064' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='211.428077 1025.196859, 216.152727 1025.196859' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='211.428077 1041.732291, 216.152727 1041.732291' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='201.978778 1036.417331, 211.428077 1036.417331' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='206.703427 1036.417331, 206.703427 1045.275598' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='210.837496 1016.929143, 210.837496 1008.661427, 202.569359 1008.661427, 202.569359 1016.929143, 210.837496 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='207.294009 1013.976387, 209.656333 1013.976387' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='207.294009 1015.157489, 209.656333 1015.157489' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='6.685485' text-anchor='start' x='202.226974' y='1013.402720'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\A B1.ElmGenstat'>
+        <polyline fill='none' points='116.270678 1007.627962, 116.270678 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='116.270678 1007.598434, 116.270678 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='116.270678' cy='1033.464575' fill='none' rx='16.535684' ry='16.534842' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='116.270678 1021.063001, 116.270678 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='105.640216 1030.511819, 126.901140 1030.511819' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='123.357653 1022.834654, 123.357653 1027.559064' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='120.995328 1025.196859, 125.719977 1025.196859' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='120.995328 1041.732291, 125.719977 1041.732291' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='111.546028 1036.417331, 120.995328 1036.417331' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='116.270678 1036.417331, 116.270678 1045.275598' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='120.404746 1016.929143, 120.404746 1008.661427, 112.136609 1008.661427, 112.136609 1016.929143, 120.404746 1008.661427' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='116.861259 1013.976387, 119.223584 1013.976387' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='116.861259 1015.157489, 119.223584 1015.157489' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='6.685485' text-anchor='start' x='111.794225' y='1013.402720'>~</text>
+      </g>
+      <g id='UAE - Dual Campus\A Aux2.ElmLod'>
+        <polyline fill='none' points='775.137853 1007.627962, 775.137853 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='775.137853 1027.005127, 775.137853 1007.598434' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='767.383521 1027.005127, 782.892184 1027.005127, 775.137853 1046.385834, 767.383521 1027.005127' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A IT2.ElmLod'>
+        <polyline fill='none' points='697.624067 1007.627962, 697.624067 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='697.624067 1027.005127, 697.624067 1007.598434' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='689.869736 1027.005127, 705.378399 1027.005127, 697.624067 1046.385834, 689.869736 1027.005127' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AL2b.ElmTr2'>
+        <polyline fill='none' points='775.137853 645.915378, 775.137853 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='775.137853 697.588604, 775.137853 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='775.137853 645.885850, 775.137853 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='775.137853' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='775.137853' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='775.137853 697.618132, 775.137853 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AL2a.ElmTr2'>
+        <polyline fill='none' points='697.624067 645.915378, 697.624067 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='697.624067 697.588604, 697.624067 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='697.624067 645.885850, 697.624067 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='697.624067' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='697.624067' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='697.624067 697.618132, 697.624067 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A Aux1.ElmLod'>
+        <polyline fill='none' points='581.353389 1007.627962, 581.353389 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='581.353389 1027.005127, 581.353389 1007.598434' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='573.599058 1027.005127, 589.107721 1027.005127, 581.353389 1046.385834, 573.599058 1027.005127' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A IT1.ElmLod'>
+        <polyline fill='none' points='503.839604 1007.627962, 503.839604 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='503.839604 1027.005127, 503.839604 1007.598434' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='496.085273 1027.005127, 511.593936 1027.005127, 503.839604 1046.385834, 496.085273 1027.005127' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AL1b.ElmTr2'>
+        <polyline fill='none' points='581.353389 645.915378, 581.353389 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='581.353389 697.588604, 581.353389 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='581.353389 645.885850, 581.353389 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='581.353389' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='581.353389' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='581.353389 697.618132, 581.353389 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AL1a.ElmTr2'>
+        <polyline fill='none' points='503.839604 645.915378, 503.839604 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='503.839604 697.588604, 503.839604 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='503.839604 645.885850, 503.839604 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='503.839604' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='503.839604' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='503.839604 697.618132, 503.839604 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AS2.ElmTr2'>
+        <polyline fill='none' points='322.974105 645.915378, 322.974105 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='322.974105 697.588604, 322.974105 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='322.974105 645.885850, 322.974105 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='322.974105' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='322.974105' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='322.974105 697.618132, 322.974105 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AS1.ElmTr2'>
+        <polyline fill='none' points='155.027571 645.915378, 155.027571 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='155.027571 697.588604, 155.027571 839.689977' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='155.027571 645.885850, 155.027571 647.468527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='155.027571' cy='662.964295' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='155.027571' cy='680.539688' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='155.027571 697.618132, 155.027571 696.035455' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AT2.ElmTr2'>
+        <polyline fill='none' points='478.001676 310.039407, 478.001676 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='478.001676 361.712633, 478.001676 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='478.001676 310.009879, 478.001676 311.592557' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='478.001676' cy='327.088324' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='478.001676' cy='344.663717' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='478.001676 361.742161, 478.001676 360.159484' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AT1.ElmTr2'>
+        <polyline fill='none' points='400.487891 310.039407, 400.487891 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='400.487891 361.712633, 400.487891 503.814006' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='400.487891 310.009879, 400.487891 311.592557' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='400.487891' cy='327.088324' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='400.487891' cy='344.663717' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='400.487891 361.742161, 400.487891 360.159484' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\North 100 km.ElmLne'>
+        <polyline fill='none' points='872.030084 51.673276, 64.594821 51.673276, 64.594821 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='872.030084 51.673276, 1679.465347 51.673276, 1679.465347 167.938035' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B-East 43 km.ElmLne'>
+        <polyline fill='none' points='1511.518813 167.938035, 1421.086063 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1511.518813 167.938035, 1601.951562 167.938035' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A-B 65 km.ElmLne'>
+        <polyline fill='none' points='872.030084 167.938035, 555.515461 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='872.030084 167.938035, 1188.544707 167.938035' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\West-A 38 km.ElmLne'>
+        <polyline fill='none' points='232.541356 167.938035, 142.108606 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='232.541356 167.938035, 322.974105 167.938035' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\East Grid.ElmXnet'>
+        <polyline fill='none' points='1653.627419 284.202794, 1653.627419 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1653.627419 297.118148, 1653.627419 284.173266' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1634.248677 297.118148, 1673.006161 297.118148, 1673.006161 322.960666, 1634.248677 322.960666, 1634.248677 297.118148' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1653.627419 297.118148, 1673.006161 310.039407, 1653.627419 322.960666, 1634.248677 310.039407, 1653.627419 297.118148' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1673.006161 297.118148, 1634.248677 322.960666' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1673.006161 322.960666, 1634.248677 297.118148' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\West Grid.ElmXnet'>
+        <polyline fill='none' points='90.432749 284.202794, 90.432749 167.938035' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='90.432749 297.118148, 90.432749 284.173266' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='71.054008 297.118148, 109.811491 297.118148, 109.811491 322.960666, 71.054008 322.960666, 71.054008 297.118148' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='90.432749 297.118148, 109.811491 310.039407, 90.432749 322.960666, 71.054008 310.039407, 90.432749 297.118148' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='109.811491 297.118148, 71.054008 322.960666' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='109.811491 322.960666, 71.054008 297.118148' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B2 33 kV.ElmTerm'>
+        <polyline fill='none' points='1517.946302 839.689977, 1685.956822 839.689977' stroke='#17c409' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\B1 33 kV.ElmTerm'>
+        <polyline fill='none' points='1324.161839 839.689977, 1492.172359 839.689977' stroke='#17c409' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\B ESS 33.ElmTerm'>
+        <polyline fill='none' points='943.020402 839.689977, 1279.041443 839.689977' stroke='#4ed21f' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\DC B 132 kV.ElmTerm'>
+        <polyline fill='none' points='930.022687 503.814006, 1679.608083 503.814006' stroke='#4cd21e' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\B 400 kV.ElmTerm'>
+        <polyline fill='none' points='1175.576531 167.938035, 1434.054239 167.938035' stroke='#5cd625' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\A2 33 kV.ElmTerm'>
+        <polyline fill='none' points='652.375700 839.689977, 820.386220 839.689977' stroke='#17c409' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\A1 33 kV.ElmTerm'>
+        <polyline fill='none' points='458.591237 839.689977, 626.601757 839.689977' stroke='#17c409' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\A ESS 33.ElmTerm'>
+        <polyline fill='none' points='77.449799 839.689977, 413.470841 839.689977' stroke='#4ed21f' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\DC A 132 kV.ElmTerm'>
+        <polyline fill='none' points='64.452085 503.814006, 814.037481 503.814006' stroke='#4cd21e' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\A 400 kV.ElmTerm'>
+        <polyline fill='none' points='310.005929 167.938035, 568.483637 167.938035' stroke='#5cd625' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\East 400.ElmTerm'>
+        <polyline fill='none' points='1589.007992 167.938035, 1718.246846 167.938035' stroke='#65d828' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\West 400.ElmTerm'>
+        <polyline fill='none' points='25.813322 167.938035, 155.052177 167.938035' stroke='#65d828' stroke-width='2.586746' />
+      </g>
+      <g id='UAE - Dual Campus\B DG x12.ElmSym::LineAttribs'>
+        <polygon fill='#ffffff' points='1579.989323 487.020207, 1579.989323 494.771191, 1572.237944 494.771191, 1572.237944 487.020207' stroke='none' />
+        <polygon fill='none' points='1579.989323 487.020207, 1579.989323 494.771191, 1572.237944 494.771191, 1572.237944 487.020207' stroke='#808080' stroke-width='1.000000' />
+        <ellipse cx='1576.113634' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B GT2.ElmSym::LineAttribs'>
+        <polygon fill='#000000' points='1489.556573 487.020207, 1489.556573 494.771191, 1481.805195 494.771191, 1481.805195 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1485.680884' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B GT1.ElmSym::LineAttribs'>
+        <polygon fill='#000000' points='1412.042788 487.020207, 1412.042788 494.771191, 1404.291410 494.771191, 1404.291410 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1408.167099' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B PV3.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='1205.339361 487.020207, 1205.339361 494.771191, 1197.587982 494.771191, 1197.587982 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1201.463672' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B PV2.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='1127.825576 487.020207, 1127.825576 494.771191, 1120.074197 494.771191, 1120.074197 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1123.949886' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B PV1.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='1037.392826 487.020207, 1037.392826 494.771191, 1029.641448 494.771191, 1029.641448 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1033.517137' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B B4.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='1249.263839 856.483775, 1249.263839 848.732791, 1257.015218 848.732791, 1257.015218 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1253.139528' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B B3.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='1158.831090 856.483775, 1158.831090 848.732791, 1166.582468 848.732791, 1166.582468 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1162.706779' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B B2.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='1068.398340 856.483775, 1068.398340 848.732791, 1076.149719 848.732791, 1076.149719 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1072.274029' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B B1.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='977.965591 856.483775, 977.965591 848.732791, 985.716969 848.732791, 985.716969 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='981.841280' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B Aux2.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='1636.832765 856.483775, 1636.832765 848.732791, 1644.584144 848.732791, 1644.584144 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1640.708455' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B IT2.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='1559.318980 856.483775, 1559.318980 848.732791, 1567.070359 848.732791, 1567.070359 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1563.194669' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BL2b.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='1636.832765 520.607804, 1636.832765 512.856820, 1644.584144 512.856820, 1644.584144 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1640.708455' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1644.584144 822.896178, 1644.584144 830.647162, 1636.832765 830.647162, 1636.832765 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1640.708455' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BL2a.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='1559.318980 520.607804, 1559.318980 512.856820, 1567.070359 512.856820, 1567.070359 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1563.194669' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1567.070359 822.896178, 1567.070359 830.647162, 1559.318980 830.647162, 1559.318980 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1563.194669' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B Aux1.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='1443.048302 856.483775, 1443.048302 848.732791, 1450.799681 848.732791, 1450.799681 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1446.923992' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B IT1.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='1365.534517 856.483775, 1365.534517 848.732791, 1373.285896 848.732791, 1373.285896 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1369.410206' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BL1b.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='1443.048302 520.607804, 1443.048302 512.856820, 1450.799681 512.856820, 1450.799681 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1446.923992' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1450.799681 822.896178, 1450.799681 830.647162, 1443.048302 830.647162, 1443.048302 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1446.923992' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BL1a.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='1365.534517 520.607804, 1365.534517 512.856820, 1373.285896 512.856820, 1373.285896 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1369.410206' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1373.285896 822.896178, 1373.285896 830.647162, 1365.534517 830.647162, 1365.534517 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1369.410206' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BS2.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='1184.669018 520.607804, 1184.669018 512.856820, 1192.420397 512.856820, 1192.420397 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1188.544707' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1192.420397 822.896178, 1192.420397 830.647162, 1184.669018 830.647162, 1184.669018 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1188.544707' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BS1.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='1016.722483 520.607804, 1016.722483 512.856820, 1024.473862 512.856820, 1024.473862 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1020.598173' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1024.473862 822.896178, 1024.473862 830.647162, 1016.722483 830.647162, 1016.722483 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1020.598173' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BT2.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='1339.696589 184.731833, 1339.696589 176.980849, 1347.447967 176.980849, 1347.447967 184.731833' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1343.572278' cy='167.938035' fill='#5cd625' rx='4.133478' ry='4.133268' stroke='#5cd625' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1347.447967 487.020207, 1347.447967 494.771191, 1339.696589 494.771191, 1339.696589 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1343.572278' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\BT1.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='1262.182803 184.731833, 1262.182803 176.980849, 1269.934182 176.980849, 1269.934182 184.731833' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1266.058493' cy='167.938035' fill='#5cd625' rx='4.133478' ry='4.133268' stroke='#5cd625' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1269.934182 487.020207, 1269.934182 494.771191, 1262.182803 494.771191, 1262.182803 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1266.058493' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A DG x12.ElmSym::LineAttribs'>
+        <polygon fill='#ffffff' points='714.418721 487.020207, 714.418721 494.771191, 706.667342 494.771191, 706.667342 487.020207' stroke='none' />
+        <polygon fill='none' points='714.418721 487.020207, 714.418721 494.771191, 706.667342 494.771191, 706.667342 487.020207' stroke='#808080' stroke-width='1.000000' />
+        <ellipse cx='710.543032' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A GT2.ElmSym::LineAttribs'>
+        <polygon fill='#000000' points='623.985971 487.020207, 623.985971 494.771191, 616.234593 494.771191, 616.234593 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='620.110282' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A GT1.ElmSym::LineAttribs'>
+        <polygon fill='#000000' points='546.472186 487.020207, 546.472186 494.771191, 538.720808 494.771191, 538.720808 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='542.596497' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A PV3.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='339.768759 487.020207, 339.768759 494.771191, 332.017380 494.771191, 332.017380 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='335.893069' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A PV2.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='262.254973 487.020207, 262.254973 494.771191, 254.503595 494.771191, 254.503595 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='258.379284' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A PV1.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='171.822224 487.020207, 171.822224 494.771191, 164.070845 494.771191, 164.070845 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='167.946535' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A B4.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='383.693237 856.483775, 383.693237 848.732791, 391.444616 848.732791, 391.444616 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='387.568926' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A B3.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='293.260488 856.483775, 293.260488 848.732791, 301.011866 848.732791, 301.011866 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='297.136177' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A B2.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='202.827738 856.483775, 202.827738 848.732791, 210.579117 848.732791, 210.579117 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='206.703427' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A B1.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='112.394989 856.483775, 112.394989 848.732791, 120.146367 848.732791, 120.146367 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='116.270678' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A Aux2.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='771.262163 856.483775, 771.262163 848.732791, 779.013542 848.732791, 779.013542 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='775.137853' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A IT2.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='693.748378 856.483775, 693.748378 848.732791, 701.499757 848.732791, 701.499757 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='697.624067' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AL2b.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='771.262163 520.607804, 771.262163 512.856820, 779.013542 512.856820, 779.013542 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='775.137853' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='779.013542 822.896178, 779.013542 830.647162, 771.262163 830.647162, 771.262163 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='775.137853' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AL2a.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='693.748378 520.607804, 693.748378 512.856820, 701.499757 512.856820, 701.499757 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='697.624067' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='701.499757 822.896178, 701.499757 830.647162, 693.748378 830.647162, 693.748378 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='697.624067' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A Aux1.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='577.477700 856.483775, 577.477700 848.732791, 585.229079 848.732791, 585.229079 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='581.353389' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A IT1.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='499.963915 856.483775, 499.963915 848.732791, 507.715293 848.732791, 507.715293 856.483775' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='503.839604' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AL1b.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='577.477700 520.607804, 577.477700 512.856820, 585.229079 512.856820, 585.229079 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='581.353389' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='585.229079 822.896178, 585.229079 830.647162, 577.477700 830.647162, 577.477700 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='581.353389' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AL1a.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='499.963915 520.607804, 499.963915 512.856820, 507.715293 512.856820, 507.715293 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='503.839604' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='507.715293 822.896178, 507.715293 830.647162, 499.963915 830.647162, 499.963915 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='503.839604' cy='839.689977' fill='#17c409' rx='4.133478' ry='4.133268' stroke='#17c409' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AS2.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='319.098416 520.607804, 319.098416 512.856820, 326.849795 512.856820, 326.849795 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='322.974105' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='326.849795 822.896178, 326.849795 830.647162, 319.098416 830.647162, 319.098416 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='322.974105' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AS1.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='151.151881 520.607804, 151.151881 512.856820, 158.903260 512.856820, 158.903260 520.607804' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='155.027571' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='158.903260 822.896178, 158.903260 830.647162, 151.151881 830.647162, 151.151881 822.896178' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='155.027571' cy='839.689977' fill='#4ed21f' rx='4.133478' ry='4.133268' stroke='#4ed21f' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AT2.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='474.125987 184.731833, 474.125987 176.980849, 481.877365 176.980849, 481.877365 184.731833' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='478.001676' cy='167.938035' fill='#5cd625' rx='4.133478' ry='4.133268' stroke='#5cd625' stroke-width='1.000000' />
+        <polygon fill='#000000' points='481.877365 487.020207, 481.877365 494.771191, 474.125987 494.771191, 474.125987 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='478.001676' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\AT1.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='396.612201 184.731833, 396.612201 176.980849, 404.363580 176.980849, 404.363580 184.731833' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='400.487891' cy='167.938035' fill='#5cd625' rx='4.133478' ry='4.133268' stroke='#5cd625' stroke-width='1.000000' />
+        <polygon fill='#000000' points='404.363580 487.020207, 404.363580 494.771191, 396.612201 494.771191, 396.612201 487.020207' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='400.487891' cy='503.814006' fill='#4cd21e' rx='4.133478' ry='4.133268' stroke='#4cd21e' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\North 100 km.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='68.470510 151.144236, 68.470510 158.895220, 60.719132 158.895220, 60.719132 151.144236' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='64.594821' cy='167.938035' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1683.341037 151.144236, 1683.341037 158.895220, 1675.589658 158.895220, 1675.589658 151.144236' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1679.465347' cy='167.938035' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\B-East 43 km.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='1437.880717 171.813527, 1430.129338 171.813527, 1430.129338 164.062543, 1437.880717 164.062543' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1421.086063' cy='167.938035' fill='#5cd625' rx='4.133478' ry='4.133268' stroke='#5cd625' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1585.156909 164.062543, 1592.908287 164.062543, 1592.908287 171.813527, 1585.156909 171.813527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1601.951562' cy='167.938035' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\A-B 65 km.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='572.310115 171.813527, 564.558736 171.813527, 564.558736 164.062543, 572.310115 164.062543' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='555.515461' cy='167.938035' fill='#5cd625' rx='4.133478' ry='4.133268' stroke='#5cd625' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1171.750054 164.062543, 1179.501432 164.062543, 1179.501432 171.813527, 1171.750054 171.813527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1188.544707' cy='167.938035' fill='#5cd625' rx='4.133478' ry='4.133268' stroke='#5cd625' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\West-A 38 km.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='158.903260 171.813527, 151.151881 171.813527, 151.151881 164.062543, 158.903260 164.062543' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='142.108606' cy='167.938035' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+        <polygon fill='#000000' points='306.179452 164.062543, 313.930830 164.062543, 313.930830 171.813527, 306.179452 171.813527' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='322.974105' cy='167.938035' fill='#5cd625' rx='4.133478' ry='4.133268' stroke='#5cd625' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\East Grid.ElmXnet::LineAttribs'>
+        <polygon fill='#000000' points='1649.751730 184.731833, 1649.751730 176.980849, 1657.503108 176.980849, 1657.503108 184.731833' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1653.627419' cy='167.938035' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+      </g>
+      <g id='UAE - Dual Campus\West Grid.ElmXnet::LineAttribs'>
+        <polygon fill='#000000' points='86.557060 184.731833, 86.557060 176.980849, 94.308439 176.980849, 94.308439 184.731833' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='90.432749' cy='167.938035' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+      </g>
+    </g>
+    <g id='Labels'>
+      <g id='UAE - Dual Campus\B DG x12.ElmSym::NameBox 0'>
+        <text fill='#808080' font-family='Arial' font-size='11.220472' text-anchor='start' x='1567.613634' y='326.052773'>0.0</text>
+        <text fill='#808080' font-family='Arial' font-size='11.220472' text-anchor='start' x='1552.113634' y='314.832300'>B DG x12</text>
+      </g>
+      <g id='UAE - Dual Campus\B GT2.ElmSym::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1474.180884' y='326.052773'>75.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1469.680884' y='314.832300'>B GT2</text>
+      </g>
+      <g id='UAE - Dual Campus\B GT1.ElmSym::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1397.667099' y='326.052773'>79.1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1393.167099' y='314.832300'>B GT1</text>
+      </g>
+      <g id='UAE - Dual Campus\B PV3.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1192.963672' y='326.052773'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1185.463672' y='314.832300'>B PV3</text>
+      </g>
+      <g id='UAE - Dual Campus\B PV2.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1115.449886' y='326.052773'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1107.949886' y='314.832300'>B PV2</text>
+      </g>
+      <g id='UAE - Dual Campus\B PV1.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1025.017137' y='326.052773'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1018.517137' y='314.832300'>B PV1</text>
+      </g>
+      <g id='UAE - Dual Campus\B B4.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1240.639528' y='1065.183078'>B B4</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1241.639528' y='1076.403551'>30.7</text>
+      </g>
+      <g id='UAE - Dual Campus\B B3.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1150.206779' y='1065.183078'>B B3</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1151.206779' y='1076.403551'>30.7</text>
+      </g>
+      <g id='UAE - Dual Campus\B B2.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1059.774029' y='1065.183078'>B B2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1060.774029' y='1076.403551'>30.7</text>
+      </g>
+      <g id='UAE - Dual Campus\B B1.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='970.341280' y='1065.183078'>B B1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='970.341280' y='1076.403551'>30.7</text>
+      </g>
+      <g id='UAE - Dual Campus\B Aux2.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1621.708455' y='1065.183078'>B Aux2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1638.708455' y='1076.403551'> </text>
+      </g>
+      <g id='UAE - Dual Campus\B IT2.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1550.194669' y='1065.183078'>B IT2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1561.194669' y='1076.403551'> </text>
+      </g>
+      <g id='UAE - Dual Campus\BL2b.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1589.446008,685.240582)' x='1589.446008' y='695.339008'>BL2b</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1600.667052,682.240735)' x='1600.667052' y='692.339160'>42.1</text>
+      </g>
+      <g id='UAE - Dual Campus\BL2a.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1511.932223,685.240582)' x='1511.932223' y='695.339008'>BL2a</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1523.153266,682.240735)' x='1523.153266' y='692.339160'>42.1</text>
+      </g>
+      <g id='UAE - Dual Campus\B Aux1.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1428.923992' y='1065.183078'>B Aux1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1444.923992' y='1076.403551'> </text>
+      </g>
+      <g id='UAE - Dual Campus\B IT1.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1357.410206' y='1065.183078'>B IT1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1367.410206' y='1076.403551'> </text>
+      </g>
+      <g id='UAE - Dual Campus\BL1b.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1395.661545,685.240582)' x='1395.661545' y='695.339008'>BL1b</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1406.882588,682.240735)' x='1406.882588' y='692.339160'>42.1</text>
+      </g>
+      <g id='UAE - Dual Campus\BL1a.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1318.147760,685.240582)' x='1318.147760' y='695.339008'>BL1a</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1329.368803,682.240735)' x='1329.368803' y='692.339160'>42.1</text>
+      </g>
+      <g id='UAE - Dual Campus\BS2.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1137.282261,682.740710)' x='1137.282261' y='692.839135'>BS2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1148.503304,683.240684)' x='1148.503304' y='693.339109'>14.8</text>
+      </g>
+      <g id='UAE - Dual Campus\BS1.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,969.335726,681.740761)' x='969.335726' y='691.839186'>BS1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,980.556770,683.240684)' x='980.556770' y='693.339109'>14.8</text>
+      </g>
+      <g id='UAE - Dual Campus\BT2.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1292.309831,346.364764)' x='1292.309831' y='356.463189'>BT2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1303.530875,347.364713)' x='1303.530875' y='357.463138'>14.4</text>
+      </g>
+      <g id='UAE - Dual Campus\BT1.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1214.796046,345.364815)' x='1214.796046' y='355.463240'>BT1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1226.017090,347.364713)' x='1226.017090' y='357.463138'>14.4</text>
+      </g>
+      <g id='UAE - Dual Campus\A DG x12.ElmSym::NameBox 0'>
+        <text fill='#808080' font-family='Arial' font-size='11.220472' text-anchor='start' x='702.043032' y='326.052773'>0.0</text>
+        <text fill='#808080' font-family='Arial' font-size='11.220472' text-anchor='start' x='686.043032' y='314.832300'>A DG x12</text>
+      </g>
+      <g id='UAE - Dual Campus\A GT2.ElmSym::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='608.610282' y='326.052773'>75.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='603.610282' y='314.832300'>A GT2</text>
+      </g>
+      <g id='UAE - Dual Campus\A GT1.ElmSym::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='531.096497' y='326.052773'>79.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='527.096497' y='314.832300'>A GT1</text>
+      </g>
+      <g id='UAE - Dual Campus\A PV3.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='327.393069' y='326.052773'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='319.393069' y='314.832300'>A PV3</text>
+      </g>
+      <g id='UAE - Dual Campus\A PV2.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='249.879284' y='326.052773'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='241.879284' y='314.832300'>A PV2</text>
+      </g>
+      <g id='UAE - Dual Campus\A PV1.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='159.446535' y='326.052773'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='152.446535' y='314.832300'>A PV1</text>
+      </g>
+      <g id='UAE - Dual Campus\A B4.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='374.568926' y='1065.183078'>A B4</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='376.068926' y='1076.403551'>30.7</text>
+      </g>
+      <g id='UAE - Dual Campus\A B3.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='284.136177' y='1065.183078'>A B3</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='285.636177' y='1076.403551'>30.7</text>
+      </g>
+      <g id='UAE - Dual Campus\A B2.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='193.703427' y='1065.183078'>A B2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='195.203427' y='1076.403551'>30.7</text>
+      </g>
+      <g id='UAE - Dual Campus\A B1.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='104.270678' y='1065.183078'>A B1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='104.770678' y='1076.403551'>30.7</text>
+      </g>
+      <g id='UAE - Dual Campus\A Aux2.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='755.637853' y='1065.183078'>A Aux2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='773.137853' y='1076.403551'> </text>
+      </g>
+      <g id='UAE - Dual Campus\A IT2.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='684.124067' y='1065.183078'>A IT2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='695.624067' y='1076.403551'> </text>
+      </g>
+      <g id='UAE - Dual Campus\AL2b.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,723.875406,685.740557)' x='723.875406' y='695.838982'>AL2b</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,735.096450,682.240735)' x='735.096450' y='692.339160'>42.1</text>
+      </g>
+      <g id='UAE - Dual Campus\AL2a.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,646.361621,685.740557)' x='646.361621' y='695.838982'>AL2a</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,657.582664,682.240735)' x='657.582664' y='692.339160'>42.1</text>
+      </g>
+      <g id='UAE - Dual Campus\A Aux1.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='562.853389' y='1065.183078'>A Aux1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='579.353389' y='1076.403551'> </text>
+      </g>
+      <g id='UAE - Dual Campus\A IT1.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='491.339604' y='1065.183078'>A IT1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='501.839604' y='1076.403551'> </text>
+      </g>
+      <g id='UAE - Dual Campus\AL1b.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,530.090943,685.740557)' x='530.090943' y='695.838982'>AL1b</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,541.311986,682.240735)' x='541.311986' y='692.339160'>42.1</text>
+      </g>
+      <g id='UAE - Dual Campus\AL1a.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,452.577158,685.740557)' x='452.577158' y='695.838982'>AL1a</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,463.798201,682.240735)' x='463.798201' y='692.339160'>42.1</text>
+      </g>
+      <g id='UAE - Dual Campus\AS2.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,271.711659,683.240684)' x='271.711659' y='693.339109'>AS2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,282.932702,683.240684)' x='282.932702' y='693.339109'>14.8</text>
+      </g>
+      <g id='UAE - Dual Campus\AS1.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,103.765124,682.240735)' x='103.765124' y='692.339160'>AS1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,114.986167,683.240684)' x='114.986167' y='693.339109'>14.8</text>
+      </g>
+      <g id='UAE - Dual Campus\AT2.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,426.739229,346.864739)' x='426.739229' y='356.963164'>AT2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,437.960273,347.364713)' x='437.960273' y='357.463138'>14.4</text>
+      </g>
+      <g id='UAE - Dual Campus\AT1.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,349.225444,345.864790)' x='349.225444' y='355.963215'>AT1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,360.446487,347.364713)' x='360.446487' y='357.463138'>14.4</text>
+      </g>
+      <g id='UAE - Dual Campus\North 100 km.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='863.540806' y='40.556725'>1.9</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='839.540806' y='29.336253'>North 100 km</text>
+      </g>
+      <g id='UAE - Dual Campus\B-East 43 km.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1500.029535' y='156.821485'>13.4</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1479.029535' y='145.601012'>B-East 43 km</text>
+      </g>
+      <g id='UAE - Dual Campus\A-B 65 km.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='863.540806' y='156.821485'>1.3</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='846.040806' y='145.601012'>A-B 65 km</text>
+      </g>
+      <g id='UAE - Dual Campus\West-A 38 km.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='221.052078' y='156.821485'>14.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='197.052078' y='145.601012'>West-A 38 km</text>
+      </g>
+      <g id='UAE - Dual Campus\East Grid.ElmXnet::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1630.627419' y='341.757910'>East Grid</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1651.627419' y='352.978383'> </text>
+      </g>
+      <g id='UAE - Dual Campus\West Grid.ElmXnet::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='64.932749' y='341.757910'>West Grid</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='88.432749' y='352.978383'> </text>
+      </g>
+      <g id='UAE - Dual Campus\B2 33 kV.ElmTerm::NameBox 0'>
+        <text fill='#17c409' font-family='Arial' font-size='15.354331' text-anchor='start' x='1454.102602' y='844.281512'>B2 33 kV</text>
+      </g>
+      <g id='UAE - Dual Campus\B1 33 kV.ElmTerm::NameBox 0'>
+        <text fill='#17c409' font-family='Arial' font-size='15.354331' text-anchor='start' x='1260.318139' y='844.281512'>B1 33 kV</text>
+      </g>
+      <g id='UAE - Dual Campus\B ESS 33.ElmTerm::NameBox 0'>
+        <text fill='#4ed21f' font-family='Arial' font-size='15.354331' text-anchor='start' x='874.208692' y='844.281512'>B ESS 33</text>
+      </g>
+      <g id='UAE - Dual Campus\DC B 132 kV.ElmTerm::NameBox 0'>
+        <text fill='#4cd21e' font-family='Arial' font-size='15.354331' text-anchor='start' x='840.289722' y='508.405541'>DC B 132 kV</text>
+      </g>
+      <g id='UAE - Dual Campus\B 400 kV.ElmTerm::NameBox 0'>
+        <text fill='#5cd625' font-family='Arial' font-size='15.354331' text-anchor='start' x='1111.750057' y='172.529570'>B 400 kV</text>
+      </g>
+      <g id='UAE - Dual Campus\A2 33 kV.ElmTerm::NameBox 0'>
+        <text fill='#17c409' font-family='Arial' font-size='15.354331' text-anchor='start' x='588.532000' y='844.281512'>A2 33 kV</text>
+      </g>
+      <g id='UAE - Dual Campus\A1 33 kV.ElmTerm::NameBox 0'>
+        <text fill='#17c409' font-family='Arial' font-size='15.354331' text-anchor='start' x='394.747537' y='844.281512'>A1 33 kV</text>
+      </g>
+      <g id='UAE - Dual Campus\A ESS 33.ElmTerm::NameBox 0'>
+        <text fill='#4ed21f' font-family='Arial' font-size='15.354331' text-anchor='start' x='8.638090' y='844.281512'>A ESS 33</text>
+      </g>
+      <g id='UAE - Dual Campus\DC A 132 kV.ElmTerm::NameBox 0'>
+        <text fill='#4cd21e' font-family='Arial' font-size='15.354331' text-anchor='start' x='-24.280881' y='508.405541'>DC A 132 kV</text>
+      </g>
+      <g id='UAE - Dual Campus\A 400 kV.ElmTerm::NameBox 0'>
+        <text fill='#5cd625' font-family='Arial' font-size='15.354331' text-anchor='start' x='246.179455' y='172.529570'>A 400 kV</text>
+      </g>
+      <g id='UAE - Dual Campus\East 400.ElmTerm::NameBox 0'>
+        <text fill='#65d828' font-family='Arial' font-size='15.354331' text-anchor='start' x='1526.156910' y='172.529570'>East 400</text>
+      </g>
+      <g id='UAE - Dual Campus\West 400.ElmTerm::NameBox 0'>
+        <text fill='#65d828' font-family='Arial' font-size='15.354331' text-anchor='start' x='-43.037759' y='172.529570'>West 400</text>
+      </g>
+    </g>
+    <g id='Results'>
+      <g id='UAE - Dual Campus\B DG x12.ElmSym::ResultBox 1'>
+        <polygon fill='#ffffff' points='1597.225838 445.851408, 1555.001429 445.851408, 1555.001429 477.977392, 1597.225838 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1563.613634' y='475.143228'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1568.613634' y='465.694409'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1568.613634' y='456.245590'>0.0</text>
+      </g>
+      <g id='UAE - Dual Campus\B GT2.ElmSym::ResultBox 1'>
+        <polygon fill='#ffffff' points='1506.793089 445.851408, 1464.568679 445.851408, 1464.568679 477.977392, 1506.793089 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1474.180884' y='475.143228'>1.131</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1475.680884' y='465.694409'>80.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1473.180884' y='456.245590'>250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\B GT1.ElmSym::ResultBox 1'>
+        <polygon fill='#ffffff' points='1429.279304 445.851408, 1387.054894 445.851408, 1387.054894 477.977392, 1429.279304 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1396.167099' y='475.143228'>1.193</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1396.167099' y='465.694409'>118.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1395.667099' y='456.245590'>250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\B PV3.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='1222.575876 445.851408, 1180.351467 445.851408, 1180.351467 477.977392, 1222.575876 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1188.963672' y='475.143228'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1193.963672' y='465.694409'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1193.963672' y='456.245590'>0.0</text>
+      </g>
+      <g id='UAE - Dual Campus\B PV2.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='1145.062091 445.851408, 1102.837682 445.851408, 1102.837682 477.977392, 1145.062091 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1111.449886' y='475.143228'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1116.449886' y='465.694409'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1116.449886' y='456.245590'>0.0</text>
+      </g>
+      <g id='UAE - Dual Campus\B PV1.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='1054.629342 445.851408, 1012.404932 445.851408, 1012.404932 477.977392, 1054.629342 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1021.017137' y='475.143228'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1026.017137' y='465.694409'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1026.017137' y='456.245590'>0.0</text>
+      </g>
+      <g id='UAE - Dual Campus\B B4.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='1232.027324 897.652574, 1274.251733 897.652574, 1274.251733 865.526590, 1232.027324 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1243.139528' y='875.920290'>67.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1245.639528' y='885.369109'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1241.139528' y='894.817928'>1.163</text>
+      </g>
+      <g id='UAE - Dual Campus\B B3.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='1141.594574 897.652574, 1183.818984 897.652574, 1183.818984 865.526590, 1141.594574 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1152.706779' y='875.920290'>67.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1155.206779' y='885.369109'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1150.706779' y='894.817928'>1.163</text>
+      </g>
+      <g id='UAE - Dual Campus\B B2.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='1051.161825 897.652574, 1093.386234 897.652574, 1093.386234 865.526590, 1051.161825 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1062.274029' y='875.920290'>67.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1064.774029' y='885.369109'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1060.274029' y='894.817928'>1.163</text>
+      </g>
+      <g id='UAE - Dual Campus\B B1.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='960.729075 897.652574, 1002.953485 897.652574, 1002.953485 865.526590, 960.729075 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='971.841280' y='875.920290'>67.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='974.341280' y='885.369109'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='969.841280' y='894.817928'>1.163</text>
+      </g>
+      <g id='UAE - Dual Campus\B Aux2.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='1619.596250 897.652574, 1661.820659 897.652574, 1661.820659 865.526590, 1619.596250 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1628.708455' y='875.920290'>100.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1630.708455' y='885.369109'>32.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1628.708455' y='894.817928'>1.833</text>
+      </g>
+      <g id='UAE - Dual Campus\B IT2.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='1542.082465 897.652574, 1584.306874 897.652574, 1584.306874 865.526590, 1542.082465 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1550.694669' y='875.920290'>400.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1553.194669' y='885.369109'>57.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1550.694669' y='894.817928'>7.037</text>
+      </g>
+      <g id='UAE - Dual Campus\BL2b.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='1619.596250 561.776603, 1661.820659 561.776603, 1661.820659 529.650619, 1619.596250 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1628.208455' y='540.044320'>250.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1630.708455' y='549.493138'>56.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1628.708455' y='558.941957'>1.106</text>
+      </g>
+      <g id='UAE - Dual Campus\BL2b.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1661.820659 781.727379, 1619.596250 781.727379, 1619.596250 813.853363, 1661.820659 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1627.708455' y='811.019199'>4.424</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1629.208455' y='801.570380'>-44.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1626.708455' y='792.121561'>-250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\BL2a.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='1542.082465 561.776603, 1584.306874 561.776603, 1584.306874 529.650619, 1542.082465 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1550.694669' y='540.044320'>250.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1553.194669' y='549.493138'>56.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1551.194669' y='558.941957'>1.106</text>
+      </g>
+      <g id='UAE - Dual Campus\BL2a.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1584.306874 781.727379, 1542.082465 781.727379, 1542.082465 813.853363, 1584.306874 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1550.194669' y='811.019199'>4.424</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1551.694669' y='801.570380'>-44.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1549.194669' y='792.121561'>-250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\B Aux1.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='1425.811787 897.652574, 1468.036196 897.652574, 1468.036196 865.526590, 1425.811787 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1434.923992' y='875.920290'>100.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1436.923992' y='885.369109'>32.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1434.923992' y='894.817928'>1.833</text>
+      </g>
+      <g id='UAE - Dual Campus\B IT1.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='1348.298002 897.652574, 1390.522411 897.652574, 1390.522411 865.526590, 1348.298002 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1356.910206' y='875.920290'>400.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1359.410206' y='885.369109'>57.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1356.910206' y='894.817928'>7.037</text>
+      </g>
+      <g id='UAE - Dual Campus\BL1b.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='1425.811787 561.776603, 1468.036196 561.776603, 1468.036196 529.650619, 1425.811787 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1434.423992' y='540.044320'>250.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1436.923992' y='549.493138'>56.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1434.923992' y='558.941957'>1.106</text>
+      </g>
+      <g id='UAE - Dual Campus\BL1b.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1468.036196 781.727379, 1425.811787 781.727379, 1425.811787 813.853363, 1468.036196 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1433.923992' y='811.019199'>4.424</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1435.423992' y='801.570380'>-44.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1432.923992' y='792.121561'>-250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\BL1a.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='1348.298002 561.776603, 1390.522411 561.776603, 1390.522411 529.650619, 1348.298002 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1356.910206' y='540.044320'>250.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1359.410206' y='549.493138'>56.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1357.410206' y='558.941957'>1.106</text>
+      </g>
+      <g id='UAE - Dual Campus\BL1a.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1390.522411 781.727379, 1348.298002 781.727379, 1348.298002 813.853363, 1390.522411 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1356.410206' y='811.019199'>4.424</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1357.910206' y='801.570380'>-44.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1355.410206' y='792.121561'>-250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\BS2.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='1167.432503 561.776603, 1209.656912 561.776603, 1209.656912 529.650619, 1167.432503 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1174.544707' y='540.044320'>-134.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1181.044707' y='549.493138'>2.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1176.044707' y='558.941957'>0.582</text>
+      </g>
+      <g id='UAE - Dual Campus\BS2.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1209.656912 781.727379, 1167.432503 781.727379, 1167.432503 813.853363, 1209.656912 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1176.044707' y='811.019199'>2.326</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1181.044707' y='801.570380'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1176.544707' y='792.121561'>135.0</text>
+      </g>
+      <g id='UAE - Dual Campus\BS1.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='999.485968 561.776603, 1041.710377 561.776603, 1041.710377 529.650619, 999.485968 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1006.598173' y='540.044320'>-134.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1013.098173' y='549.493138'>2.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1008.098173' y='558.941957'>0.582</text>
+      </g>
+      <g id='UAE - Dual Campus\BS1.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1041.710377 781.727379, 999.485968 781.727379, 999.485968 813.853363, 1041.710377 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1008.098173' y='811.019199'>2.326</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1013.098173' y='801.570380'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1008.598173' y='792.121561'>135.0</text>
+      </g>
+      <g id='UAE - Dual Campus\BT2.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='1322.460073 225.900632, 1364.684483 225.900632, 1364.684483 193.774648, 1322.460073 193.774648' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1331.572278' y='204.168349'>115.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1334.072278' y='213.617168'>18.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1331.072278' y='223.065986'>0.166</text>
+      </g>
+      <g id='UAE - Dual Campus\BT2.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1364.684483 445.851408, 1322.460073 445.851408, 1322.460073 477.977392, 1364.684483 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1331.072278' y='475.143228'>0.503</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1332.072278' y='465.694409'>-16.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1329.572278' y='456.245590'>-115.7</text>
+      </g>
+      <g id='UAE - Dual Campus\BT1.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='1244.946288 225.900632, 1287.170697 225.900632, 1287.170697 193.774648, 1244.946288 193.774648' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1254.058493' y='204.168349'>115.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1256.558493' y='213.617168'>18.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1253.558493' y='223.065986'>0.166</text>
+      </g>
+      <g id='UAE - Dual Campus\BT1.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1287.170697 445.851408, 1244.946288 445.851408, 1244.946288 477.977392, 1287.170697 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1253.558493' y='475.143228'>0.503</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1254.558493' y='465.694409'>-16.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1252.058493' y='456.245590'>-115.7</text>
+      </g>
+      <g id='UAE - Dual Campus\A DG x12.ElmSym::ResultBox 1'>
+        <polygon fill='#ffffff' points='731.655236 445.851408, 689.430827 445.851408, 689.430827 477.977392, 731.655236 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='698.043032' y='475.143228'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='703.043032' y='465.694409'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='703.043032' y='456.245590'>0.0</text>
+      </g>
+      <g id='UAE - Dual Campus\A GT2.ElmSym::ResultBox 1'>
+        <polygon fill='#ffffff' points='641.222487 445.851408, 598.998077 445.851408, 598.998077 477.977392, 641.222487 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='608.610282' y='475.143228'>1.131</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='610.110282' y='465.694409'>80.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='607.610282' y='456.245590'>250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\A GT1.ElmSym::ResultBox 1'>
+        <polygon fill='#ffffff' points='563.708702 445.851408, 521.484292 445.851408, 521.484292 477.977392, 563.708702 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='530.596497' y='475.143228'>1.192</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='530.096497' y='465.694409'>118.4</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='530.096497' y='456.245590'>250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\A PV3.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='357.005274 445.851408, 314.780865 445.851408, 314.780865 477.977392, 357.005274 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='323.393069' y='475.143228'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='328.393069' y='465.694409'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='328.393069' y='456.245590'>0.0</text>
+      </g>
+      <g id='UAE - Dual Campus\A PV2.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='279.491489 445.851408, 237.267079 445.851408, 237.267079 477.977392, 279.491489 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='245.879284' y='475.143228'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='250.879284' y='465.694409'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='250.879284' y='456.245590'>0.0</text>
+      </g>
+      <g id='UAE - Dual Campus\A PV1.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='189.058739 445.851408, 146.834330 445.851408, 146.834330 477.977392, 189.058739 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='155.446535' y='475.143228'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='160.446535' y='465.694409'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='160.446535' y='456.245590'>0.0</text>
+      </g>
+      <g id='UAE - Dual Campus\A B4.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='366.456722 897.652574, 408.681131 897.652574, 408.681131 865.526590, 366.456722 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='377.568926' y='875.920290'>67.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='378.568926' y='885.369109'>-0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='375.568926' y='894.817928'>1.163</text>
+      </g>
+      <g id='UAE - Dual Campus\A B3.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='276.023972 897.652574, 318.248382 897.652574, 318.248382 865.526590, 276.023972 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='287.136177' y='875.920290'>67.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='288.136177' y='885.369109'>-0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='285.136177' y='894.817928'>1.163</text>
+      </g>
+      <g id='UAE - Dual Campus\A B2.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='185.591223 897.652574, 227.815632 897.652574, 227.815632 865.526590, 185.591223 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='196.703427' y='875.920290'>67.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='197.703427' y='885.369109'>-0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='194.703427' y='894.817928'>1.163</text>
+      </g>
+      <g id='UAE - Dual Campus\A B1.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='95.158473 897.652574, 137.382883 897.652574, 137.382883 865.526590, 95.158473 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='106.270678' y='875.920290'>67.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='107.270678' y='885.369109'>-0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='104.270678' y='894.817928'>1.163</text>
+      </g>
+      <g id='UAE - Dual Campus\A Aux2.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='754.025648 897.652574, 796.250057 897.652574, 796.250057 865.526590, 754.025648 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='763.137853' y='875.920290'>100.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='765.137853' y='885.369109'>32.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='763.137853' y='894.817928'>1.833</text>
+      </g>
+      <g id='UAE - Dual Campus\A IT2.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='676.511863 897.652574, 718.736272 897.652574, 718.736272 865.526590, 676.511863 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='685.124067' y='875.920290'>400.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='687.624067' y='885.369109'>57.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='685.124067' y='894.817928'>7.037</text>
+      </g>
+      <g id='UAE - Dual Campus\AL2b.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='754.025648 561.776603, 796.250057 561.776603, 796.250057 529.650619, 754.025648 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='762.637853' y='540.044320'>250.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='765.137853' y='549.493138'>56.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='763.137853' y='558.941957'>1.106</text>
+      </g>
+      <g id='UAE - Dual Campus\AL2b.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='796.250057 781.727379, 754.025648 781.727379, 754.025648 813.853363, 796.250057 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='762.137853' y='811.019199'>4.424</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='763.637853' y='801.570380'>-44.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='761.137853' y='792.121561'>-250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\AL2a.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='676.511863 561.776603, 718.736272 561.776603, 718.736272 529.650619, 676.511863 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='685.124067' y='540.044320'>250.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='687.624067' y='549.493138'>56.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='685.624067' y='558.941957'>1.106</text>
+      </g>
+      <g id='UAE - Dual Campus\AL2a.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='718.736272 781.727379, 676.511863 781.727379, 676.511863 813.853363, 718.736272 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='684.624067' y='811.019199'>4.424</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='686.124067' y='801.570380'>-44.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='683.624067' y='792.121561'>-250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\A Aux1.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='560.241185 897.652574, 602.465594 897.652574, 602.465594 865.526590, 560.241185 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='569.353389' y='875.920290'>100.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='571.353389' y='885.369109'>32.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='569.353389' y='894.817928'>1.833</text>
+      </g>
+      <g id='UAE - Dual Campus\A IT1.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='482.727399 897.652574, 524.951809 897.652574, 524.951809 865.526590, 482.727399 865.526590' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='491.339604' y='875.920290'>400.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='493.839604' y='885.369109'>57.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='491.339604' y='894.817928'>7.037</text>
+      </g>
+      <g id='UAE - Dual Campus\AL1b.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='560.241185 561.776603, 602.465594 561.776603, 602.465594 529.650619, 560.241185 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='568.853389' y='540.044320'>250.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='571.353389' y='549.493138'>56.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='569.353389' y='558.941957'>1.106</text>
+      </g>
+      <g id='UAE - Dual Campus\AL1b.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='602.465594 781.727379, 560.241185 781.727379, 560.241185 813.853363, 602.465594 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='568.353389' y='811.019199'>4.424</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='569.853389' y='801.570380'>-44.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='567.353389' y='792.121561'>-250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\AL1a.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='482.727399 561.776603, 524.951809 561.776603, 524.951809 529.650619, 482.727399 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='491.339604' y='540.044320'>250.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='493.839604' y='549.493138'>56.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='491.839604' y='558.941957'>1.106</text>
+      </g>
+      <g id='UAE - Dual Campus\AL1a.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='524.951809 781.727379, 482.727399 781.727379, 482.727399 813.853363, 524.951809 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='490.839604' y='811.019199'>4.424</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='492.339604' y='801.570380'>-44.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='489.839604' y='792.121561'>-250.0</text>
+      </g>
+      <g id='UAE - Dual Campus\AS2.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='301.861901 561.776603, 344.086310 561.776603, 344.086310 529.650619, 301.861901 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='308.974105' y='540.044320'>-134.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='315.474105' y='549.493138'>2.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='310.474105' y='558.941957'>0.582</text>
+      </g>
+      <g id='UAE - Dual Campus\AS2.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='344.086310 781.727379, 301.861901 781.727379, 301.861901 813.853363, 344.086310 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='310.474105' y='811.019199'>2.326</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='315.474105' y='801.570380'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='310.974105' y='792.121561'>135.0</text>
+      </g>
+      <g id='UAE - Dual Campus\AS1.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='133.915366 561.776603, 176.139775 561.776603, 176.139775 529.650619, 133.915366 529.650619' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='141.027571' y='540.044320'>-134.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='147.527571' y='549.493138'>2.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='142.527571' y='558.941957'>0.582</text>
+      </g>
+      <g id='UAE - Dual Campus\AS1.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='176.139775 781.727379, 133.915366 781.727379, 133.915366 813.853363, 176.139775 813.853363' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='142.527571' y='811.019199'>2.326</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='147.527571' y='801.570380'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='143.027571' y='792.121561'>135.0</text>
+      </g>
+      <g id='UAE - Dual Campus\AT2.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='456.889471 225.900632, 499.113881 225.900632, 499.113881 193.774648, 456.889471 193.774648' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='466.001676' y='204.168349'>115.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='468.001676' y='213.617168'>18.4</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='465.501676' y='223.065986'>0.166</text>
+      </g>
+      <g id='UAE - Dual Campus\AT2.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='499.113881 445.851408, 456.889471 445.851408, 456.889471 477.977392, 499.113881 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='465.501676' y='475.143228'>0.503</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='466.501676' y='465.694409'>-16.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='464.001676' y='456.245590'>-115.7</text>
+      </g>
+      <g id='UAE - Dual Campus\AT1.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='379.375686 225.900632, 421.600095 225.900632, 421.600095 193.774648, 379.375686 193.774648' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='388.487891' y='204.168349'>115.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='390.487891' y='213.617168'>18.4</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='387.987891' y='223.065986'>0.166</text>
+      </g>
+      <g id='UAE - Dual Campus\AT1.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='421.600095 445.851408, 379.375686 445.851408, 379.375686 477.977392, 421.600095 477.977392' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='387.987891' y='475.143228'>0.503</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='388.987891' y='465.694409'>-16.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='386.487891' y='456.245590'>-115.7</text>
+      </g>
+      <g id='UAE - Dual Campus\North 100 km.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='85.707026 109.975437, 43.482616 109.975437, 43.482616 142.101422, 85.707026 142.101422' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='51.594821' y='139.267257'>0.044</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='53.594821' y='129.818438'>-31.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='55.594821' y='120.369619'>-3.6</text>
+      </g>
+      <g id='UAE - Dual Campus\North 100 km.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='1700.577552 109.975437, 1658.353143 109.975437, 1658.353143 142.101422, 1700.577552 142.101422' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1666.965347' y='139.267257'>0.045</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1667.965347' y='129.818438'>-31.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1671.965347' y='120.369619'>3.6</text>
+      </g>
+      <g id='UAE - Dual Campus\B-East 43 km.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='1479.051611 189.049165, 1479.051611 146.826905, 1446.923992 146.826905, 1446.923992 189.049165' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,1448.813852,181.937322)' x='1448.813852' y='190.441259'>-226.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,1458.263151,178.937475)' x='1458.263151' y='187.441412'>-16.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,1467.712451,179.937424)' x='1467.712451' y='188.441361'>0.321</text>
+      </g>
+      <g id='UAE - Dual Campus\B-East 43 km.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='1543.986014 146.826905, 1543.986014 189.049165, 1576.113634 189.049165, 1576.113634 146.826905' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,1564.774955,180.437398)' x='1564.774955' y='188.941335'>0.320</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,1555.325655,176.937577)' x='1555.325655' y='185.441514'>-7.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,1545.876355,180.937373)' x='1545.876355' y='189.441310'>226.4</text>
+      </g>
+      <g id='UAE - Dual Campus\A-B 65 km.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='613.481009 189.049165, 613.481009 146.826905, 581.353389 146.826905, 581.353389 189.049165' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,583.243249,175.437653)' x='583.243249' y='183.941590'>5.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,592.692549,179.437449)' x='592.692549' y='187.941386'>-20.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,602.141849,180.437398)' x='602.141849' y='188.941335'>0.030</text>
+      </g>
+      <g id='UAE - Dual Campus\A-B 65 km.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='1130.579159 146.826905, 1130.579159 189.049165, 1162.706779 189.049165, 1162.706779 146.826905' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,1151.368100,180.437398)' x='1151.368100' y='188.941335'>0.030</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,1141.918800,179.437449)' x='1141.918800' y='187.941386'>-20.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,1132.469500,176.937577)' x='1132.469500' y='185.441514'>-5.5</text>
+      </g>
+      <g id='UAE - Dual Campus\West-A 38 km.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='200.074154 189.049165, 200.074154 146.826905, 167.946535 146.826905, 167.946535 189.049165' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,169.836395,180.437398)' x='169.836395' y='188.941335'>237.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,179.285695,176.937577)' x='179.285695' y='185.441514'>-3.8</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,188.734995,180.437398)' x='188.734995' y='188.941335'>0.336</text>
+      </g>
+      <g id='UAE - Dual Campus\West-A 38 km.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='265.008557 146.826905, 265.008557 189.049165, 297.136177 189.049165, 297.136177 146.826905' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,285.797498,180.437398)' x='285.797498' y='188.941335'>0.337</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,276.348198,179.437449)' x='276.348198' y='187.941386'>-16.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' transform='rotate(270.000000,266.898898,181.937322)' x='266.898898' y='190.441259'>-237.0</text>
+      </g>
+      <g id='UAE - Dual Campus\East Grid.ElmXnet::ResultBox 1'>
+        <polygon fill='#ffffff' points='1632.515214 225.900632, 1674.739624 225.900632, 1674.739624 193.774648, 1632.515214 193.774648' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1641.127419' y='204.168349'>230.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1642.127419' y='213.617168'>-38.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1641.127419' y='223.065986'>0.330</text>
+      </g>
+      <g id='UAE - Dual Campus\West Grid.ElmXnet::ResultBox 1'>
+        <polygon fill='#ffffff' points='69.320545 225.900632, 111.544954 225.900632, 111.544954 193.774648, 69.320545 193.774648' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='77.932749' y='204.168349'>233.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='78.932749' y='213.617168'>-34.8</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='77.432749' y='223.065986'>0.334</text>
+      </g>
+      <g id='UAE - Dual Campus\B2 33 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='1517.978292 873.109268, 1560.202701 873.109268, 1560.202701 840.983284, 1517.978292 840.983284' stroke='#17c409' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1529.590496' y='851.376984'>33.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1529.590496' y='860.825803'>1.00</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1530.090496' y='870.274622'>-4.5</text>
+      </g>
+      <g id='UAE - Dual Campus\B1 33 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='1324.193828 873.109268, 1366.418238 873.109268, 1366.418238 840.983284, 1324.193828 840.983284' stroke='#17c409' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1335.806033' y='851.376984'>33.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1335.806033' y='860.825803'>1.00</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1336.306033' y='870.274622'>-4.5</text>
+      </g>
+      <g id='UAE - Dual Campus\B ESS 33.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='943.084381 873.109268, 985.308791 873.109268, 985.308791 840.983284, 943.084381 840.983284' stroke='#4ed21f' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='954.196586' y='851.376984'>33.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='954.696586' y='860.825803'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='955.696586' y='870.274622'>-1.1</text>
+      </g>
+      <g id='UAE - Dual Campus\DC B 132 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='930.165411 537.233297, 972.389820 537.233297, 972.389820 505.107313, 930.165411 505.107313' stroke='#4cd21e' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='939.277616' y='515.501013'>134.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='942.277616' y='524.949832'>1.01</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='942.277616' y='534.398651'>-2.0</text>
+      </g>
+      <g id='UAE - Dual Campus\B 400 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='1175.625746 201.357326, 1217.850156 201.357326, 1217.850156 169.231342, 1175.625746 169.231342' stroke='#5cd625' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1184.237951' y='179.625043'>407.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1187.237951' y='189.073861'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1187.737951' y='198.522680'>-0.9</text>
+      </g>
+      <g id='UAE - Dual Campus\A2 33 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='652.407690 873.109268, 694.632099 873.109268, 694.632099 840.983284, 652.407690 840.983284' stroke='#17c409' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='664.019894' y='851.376984'>33.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='664.019894' y='860.825803'>1.00</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='664.519894' y='870.274622'>-4.5</text>
+      </g>
+      <g id='UAE - Dual Campus\A1 33 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='458.623226 873.109268, 500.847636 873.109268, 500.847636 840.983284, 458.623226 840.983284' stroke='#17c409' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='470.235431' y='851.376984'>33.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='470.235431' y='860.825803'>1.00</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='470.735431' y='870.274622'>-4.5</text>
+      </g>
+      <g id='UAE - Dual Campus\A ESS 33.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='77.513779 873.109268, 119.738189 873.109268, 119.738189 840.983284, 77.513779 840.983284' stroke='#4ed21f' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='88.625984' y='851.376984'>33.5</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='89.125984' y='860.825803'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='89.625984' y='870.274622'>-1.0</text>
+      </g>
+      <g id='UAE - Dual Campus\DC A 132 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='64.594809 537.233297, 106.819218 537.233297, 106.819218 505.107313, 64.594809 505.107313' stroke='#4cd21e' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='73.707013' y='515.501013'>134.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='76.707013' y='524.949832'>1.01</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='76.707013' y='534.398651'>-1.9</text>
+      </g>
+      <g id='UAE - Dual Campus\A 400 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='310.055144 201.357326, 352.279554 201.357326, 352.279554 169.231342, 310.055144 169.231342' stroke='#5cd625' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='318.667349' y='179.625043'>407.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='321.667349' y='189.073861'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='322.167349' y='198.522680'>-0.9</text>
+      </g>
+      <g id='UAE - Dual Campus\East 400.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='1589.032599 201.357326, 1631.257009 201.357326, 1631.257009 169.231342, 1589.032599 169.231342' stroke='#65d828' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1597.644804' y='179.625043'>408.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1600.644804' y='189.073861'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1602.644804' y='198.522680'>0.0</text>
+      </g>
+      <g id='UAE - Dual Campus\West 400.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='25.837930 201.357326, 68.062339 201.357326, 68.062339 169.231342, 25.837930 169.231342' stroke='#65d828' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='34.450135' y='179.625043'>408.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='37.450135' y='189.073861'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='39.450135' y='198.522680'>0.0</text>
+      </g>
+    </g>
+  </g>
+
+</svg>

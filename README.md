@@ -1,5 +1,9 @@
 # 100 MW 光伏与 50 MW / 200 MWh 储能并网研究
 
+**[Data Center Grid System for UAE · English](uae-data-center/README.md) · [阿联酋双园区电网 · 中文](uae-data-center/README.zh-CN.md)**　|　[下载 UAE 工程](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/uae-data-center/Data_Center_Grid_System_for_UAE.pfd) · [储能选型计算器](uae-data-center/report.html)
+
+独立的 400/132/33 kV 合成算例，模拟两座各 1 GW 的数据中心。每座包含三组光伏、两台燃机、柴油备用机群和四组储能。通过 15 个工况、20 项单支路退出和 4 条全天曲线，比较削峰、失电备用及低光照日补电策略。
+
 **[光储并网韧性研究 · 中文](grid-resilience/README.md) · [Grid Resilience · English](grid-resilience/README.en.md)**　|　[下载新版 PowerFactory 工程](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/grid-resilience/GridResilience_132kV.pfd) · [中英双语交互报告](grid-resilience/report.html)
 
 新版包含 13 个工况、3 组 RMS 动态仿真和 5 种运行方式下的 65 项单支路退出筛查。A 回退出后，充电 30 MW 将 B 回负载率从 127.2% 降到 87.8%。从 80% 电量开始，41 分 40 秒后就需要其他措施。新版对比了只停充、转为光伏限发和控制失效三种结果。

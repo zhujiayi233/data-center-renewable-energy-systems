@@ -1,5 +1,9 @@
 # Grid connection of a 100 MW solar plant and a 50 MW / 200 MWh battery
 
+**[Data Center Grid System for UAE](uae-data-center/README.md)** · [中文](uae-data-center/README.zh-CN.md) · [Storage calculator](uae-data-center/report.html)
+
+This separate PowerFactory study models two 1 GW campuses with solar, gas generation, diesel backup and battery storage. Compare 15 operating cases, 20 single-branch outages and four daily profiles on a synthetic 400/132/33 kV network.
+
 [简体中文](README.md) · **[Grid Resilience in PowerFactory · English](grid-resilience/README.en.md)** · [中文版](grid-resilience/README.md)
 
 The new [PowerFactory study](grid-resilience/) covers 13 cases, three RMS runs and 65 single-branch contingencies. At 80% initial SOC, charging at 30 MW relieves the overload for 41 min 40 s. The study tests PV curtailment at the energy ceiling and a failure to respond.

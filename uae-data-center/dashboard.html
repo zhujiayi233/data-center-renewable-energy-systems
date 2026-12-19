@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Data Center Grid System for UAE</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1280px;padding:32px 4vw 56px;font:16px/1.5 "Segoe UI",sans-serif;color:#123146}
+header{letter-spacing:1.5px;font-weight:700;font-size:13px;color:#08786f}h1{font-size:clamp(30px,4.3vw,55px);margin:14px 0;line-height:1.15;letter-spacing:-1px}p{color:#456474;max-width:950px}h2{font-size:26px;margin:35px 0 6px}main{margin:26px 0;padding:26px 32px;background:#102f42;color:white;border-radius:14px}main h2{margin-top:0}main p{color:#cddde5;margin:6px 0 18px}.controls,.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px}label{display:flex;gap:12px;flex-direction:column}strong{display:block;color:#70e2c9;font-size:28px}input,select{font:inherit;width:100%;accent-color:#70e2c9}select{color:#113246;padding:5px;border-radius:6px}small{display:block;margin:14px 0 0;color:#cddde5}#verdict{padding:13px 0;border-top:1px solid #436172;margin-top:22px;font-weight:600}table{width:100%;white-space:nowrap;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}td,th{padding:11px;border-bottom:1px solid #dce6ee}td:first-child,th:first-child{text-align:left}th{font-size:14px;background:#f3f7fa}svg{width:100%;height:auto;min-width:730px}.wide{overflow:auto;margin-top:24px}button{padding:7px 15px;border:none;background:#d6eee9;color:#123146;border-radius:6px;cursor:pointer;font:inherit}hr{border:none;border-top:1px solid #dae3ed;margin:25px 0}
+</style></head><body>
+<header>POWERFACTORY 2024 &nbsp; / &nbsp; 400 · 132 · 33 kV &nbsp; / &nbsp; SYNTHETIC STUDY</header>
+<h1>Data Center Grid System for UAE</h1>
+<p>Two independent 1 GW campuses connect to a common 400 kV ring. Each has three 300 MW solar arrays, two gas turbines and a 600 MW standby diesel fleet. The study tests storage for four hours of peak reduction followed by 15 minutes of island support.</p>
+<main><h2>How much storage does one campus need?</h2><p>The base design uses four 200 MW / 600 MWh blocks. The calculator reserves one block for maintenance. Change the inputs to test the remaining capability.</p>
+<div class="controls"><label>Installed blocks<select id="count"><option>3</option><option selected>4</option><option>5</option></select></label>
+<label>Energy per block<select id="energy"><option value="500">500 MWh</option><option value="600" selected>600 MWh</option><option value="700">700 MWh</option></select></label>
+<label>Retained capacity <span id="healthlabel"></span><input type="range" min="70" max="100" value="90" id="health"></label>
+<label>Bridge duration <span id="timelabel"></span><input type="range" min="5" max="60" step="5" value="15" id="minutes"></label></div>
+<div id="verdict" aria-live="polite"></div><div class="metrics"><div>Available power<strong id="power"></strong></div><div>AC energy available<strong id="available"></strong></div><div>AC energy needed<strong id="need"></strong></div><div>Energy margin<strong id="margin"></strong></div></div>
+<small>Per campus, 10–90% SOC, 96% discharge efficiency, 270 MW for 4 h and 510 MW for the bridge. The calculator checks energy and power only. It does not rerun PowerFactory.</small><br><button id="reset">Reset assumptions</button></main>
+<h2>When should the battery recharge?</h2><p>With solar output at 65% of the clear profile, charging only from surplus PV misses the evening import target for 3.25 hours. Both grid-assisted schedules meet it. Starting earlier avoids a new afternoon peak.</p>
+<div class="wide"><!--graphic--></div>
+<div class="wide"><table><thead><tr><th>Profile</th><th>18:00 SOC %</th><th>Evening max MW</th><th>Day max MW</th><th>Hours over 250 MW¹</th><th>Top-up MWh</th></tr></thead><tbody><!--rows--></tbody></table></div>
+<p>¹ Only the 18:00–22:00 window has a 250 MW target. Figures are for campus A. Both sites use the same schedule. The chart and table show four fixed simulations with 96 intervals each, independent of the calculator.</p>
+<hr><h2>What if both sites lose the grid?</h2><p>Case 12 dispatches 510 MW from three available battery blocks at each site. Two synchronized gas turbines cover the balance and losses. Case 13 replaces battery output with diesel generation. In case 14 only two blocks remain available at A. Its first gas turbine must supply 351.5 MW against a 275 MW study ceiling.</p>
+<p>These are balanced AC snapshots. They do not verify UPS continuity, transition stability, protection, diesel start times, fuel availability or compliance. The model uses assumed equipment and weather profiles.</p>
+<script>
+const el=id=>document.getElementById(id);
+function update(){
+ const n=Number(el('count').value)-1,h=Number(el('health').value),t=Number(el('minutes').value);
+ const rated=n*200,have=n*Number(el('energy').value)*h/100*.8*.96,need=1080+510*t/60;
+ el('healthlabel').textContent=h+'%';el('timelabel').textContent=t+' min';
+ el('power').textContent=rated+' MW';el('available').textContent=have.toFixed(1)+' MWh';
+ el('need').textContent=need.toFixed(1)+' MWh';el('margin').textContent=(have-need).toFixed(1)+' MWh';
+ const fail=[rated<510?'power':'',have<need?'energy':''].filter(Boolean);
+ el('verdict').textContent=fail.length?'Shortfall in '+fail.join(' and '):'Meets the assumed power and energy targets';
+ el('verdict').style.color=fail.length?'#ffc294':'#70e2c9';
+}
+const ids=['count','energy','health','minutes'];ids.forEach(id=>el(id).oninput=update);
+el('reset').onclick=()=>{ids.forEach((id,i)=>el(id).value=[4,600,90,15][i]);update()};update();
+</script></body></html>

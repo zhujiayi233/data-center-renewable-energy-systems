@@ -20,3 +20,6 @@ Desktop.ini
 
 /grid-resilience/__pycache__/
 /grid-resilience/*.pyc
+
+/uae-data-center/__pycache__/
+/uae-data-center/*.pyc

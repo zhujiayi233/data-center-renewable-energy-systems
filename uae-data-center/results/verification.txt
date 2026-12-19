@@ -1,0 +1,20 @@
+Imported: Data Center Grid System for UAE Default: 01 Noon - PV and charge
+01 Noon - PV and charge verified OK
+02 Full - curtail PV verified OK
+03 Cloud over A verified OK
+04 Night - no storage verified OK
+05 Peak - 270 MW each verified OK
+06 Loss of A grid bank verified OK
+07 Loss of A load bank verified OK
+08 Open West to A 400 kV verified OK
+09 Loss of A gas unit 2 verified OK
+10 Peak - one BESS out each verified OK
+11 A island - B on grid verified OK
+12 Both islands - bridge verified OK
+13 Both islands - diesel verified OK
+14 Stress - two BESS out A verified AGT1
+15 Noon - no PV cap verified A_EXPORT|B_EXPORT
+15/15 cases reproduced. 13 within study limits and 2 intentional violations. 24.0.2
+branches 20 []
+Min discharge to keep both imports at or below 250 MW: 251.497
+Delivered margin 36.659999999999854 MWh, reserve minutes at 510 MW after peak: 19.312941176470588
