@@ -2,6 +2,10 @@
 
 [English](README.md) · **简体中文**　|　[下载 PowerFactory 2024 工程](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/uae-data-center/Data_Center_Grid_System_for_UAE.pfd) · [英文储能选型计算器](report.html) · [工况结果](results/cases.csv)
 
+本项目为自建的 12 母线系统，含 4 条 400 kV 母线、2 条 132 kV 母线和 6 条 33 kV 母线，不属于 IEEE 标准测试算例。
+
+IEEE 测试算例便于教学、验证方法和横向比较。实际并网研究通常按现场电网拓扑、设备参数和运行调度规则建模。本概念模型参考阿联酋当地采用的电压层级，使用假设的系统数据，适合展示研究方法，不能据此判断实际项目能否满足并网要求。
+
 **两座各 1 GW 的数据中心共用 400 kV 环网。储能需要多大，才能在削峰后保留失电备用？** 本算例比较五种候选方案。满足下述目标且装机电量最小的候选是**每座 800 MW / 2,400 MWh**，两座合计 **1.6 GW / 4.8 GWh**。每座分四组，允许其中一组停运。选型依赖燃机已并机、白天能够充足电、柴油机能在假设的 15 分钟内接替。
 
 ![低光照日三种充电安排下每座园区的外网取电和电池荷电状态](results/dispatch.svg)

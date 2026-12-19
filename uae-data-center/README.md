@@ -2,6 +2,10 @@
 
 **English** · [简体中文](README.zh-CN.md)　|　[Download PowerFactory 2024 project](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/uae-data-center/Data_Center_Grid_System_for_UAE.pfd) · [Storage calculator and dispatch report](report.html) · [Case results](results/cases.csv)
 
+This is a custom 12-bus system with four buses at 400 kV, two at 132 kV and six at 33 kV. It is not an IEEE benchmark test case.
+
+IEEE test cases provide a common basis for teaching, validating methods and comparing results. A real grid connection study typically uses site-specific network topology, equipment parameters and operating rules. This conceptual model draws on voltage levels used in the UAE and uses assumed system data. It demonstrates the study method and cannot establish whether an actual project meets grid connection requirements.
+
 **Two 1 GW campuses share a 400 kV ring. How much storage can reduce evening imports and still cover a grid outage?** For the assumptions below, the smallest passing candidate by installed energy is **800 MW / 2,400 MWh per campus**, or **1.6 GW / 4.8 GWh** across both. Four equal blocks allow one to be unavailable at each site. The result depends on synchronized gas generation, adequate recharge and the assumed 15-minute diesel handover.
 
 ![Grid import and state of charge under three recharge strategies](results/dispatch.svg)
