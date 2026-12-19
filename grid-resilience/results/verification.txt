@@ -1,0 +1,20 @@
+Imported: Grid Resilience - PV BESS 132kV Default case: 01 Intact - PV 100 MW
+01 Intact - PV 100 MW OK
+02 A open - no response OK
+03 A open - charge 30 MW OK
+04 SOC 90 - no fallback OK
+05 SOC 90 - PV to 70 MW OK
+06 B open - charge 30 MW OK
+07 Line 4-5 out - POI control OK
+08 Line 4-5 out - C5 on OK
+09 Evening - discharge 50 OK
+10 Intact - charge 30 MW OK
+11 RMS - delayed charging OK
+12 RMS - full battery PV cut OK
+13 RMS - control unavailable OK
+rows 608 [0, 1, 3, 2, 4, 5, 6]
+rows 608 [0, 1, 3, 2, 4, 5, 6]
+rows 602 [0, 1, 3, 2, 4, 5, 6]
+13/13 load flows and 3/3 RMS simulations verified. 24.0.2
+70 screen rows, 14 converter points
+1029 samples; CacheInfo(hits=966, misses=63, maxsize=None, currsize=63)

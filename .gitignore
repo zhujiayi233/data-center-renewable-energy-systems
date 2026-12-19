@@ -17,3 +17,6 @@ Desktop.ini
 # PowerFactory Python scripts
 /powerfactory/__pycache__/
 /powerfactory/*.pyc
+
+/grid-resilience/__pycache__/
+/grid-resilience/*.pyc

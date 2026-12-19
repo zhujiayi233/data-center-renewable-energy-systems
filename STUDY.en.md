@@ -1,5 +1,11 @@
 # Grid connection of a 100 MW solar plant and a 50 MW / 200 MWh battery
 
+[简体中文](README.md) · **[Grid Resilience in PowerFactory · English](grid-resilience/README.en.md)** · [中文版](grid-resilience/README.md)
+
+The new [PowerFactory study](grid-resilience/) covers 13 cases, three RMS runs and 65 single-branch contingencies. At 80% initial SOC, charging at 30 MW relieves the overload for 41 min 40 s. The study tests PV curtailment at the energy ceiling and a failure to respond.
+
+## Original MATLAB study
+
 **MATLAB feasibility study · 132 kV point of interconnection · Synthetic data**
 
 ## Engineering question

@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>132 kV · Grid Resilience</title>
+<style>
+*{box-sizing:border-box}body{color:#173550;background:#fff;margin:0 auto;padding:32px 5vw 48px;max-width:1320px;font:16px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+header,.row{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+b{font-size:14px;letter-spacing:1px;color:#00796f}h1{margin:24px 0 4px;font-size:clamp(26px,4vw,42px);line-height:1.25}p{color:#475e73;margin:10px 0 22px}svg{width:100%;height:auto}button,select{padding:9px 15px;color:#14314b;border:1px solid #b7cad5;background:white;border-radius:7px;font:inherit;cursor:pointer}
+table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:9px 12px;border-bottom:1px solid #dce5eb}th{color:#48657b;background:#f4f7fa}td:first-child,th:first-child,td:last-child,th:last-child{text-align:left}td:last-child{color:#ab371c;font-weight:600}tr.ok td:last-child{color:#00796f}.wide{overflow:auto}summary{font-size:20px;font-weight:bold;cursor:pointer}#score{font-weight:bold;color:#00796f}details{margin:26px 0 12px}hr{height:1px;background:#dce5eb;border:0;margin:28px 0}h2{font-size:24px;margin:12px 0}
+</style></head><body>
+<header><b>GRID RESILIENCE &nbsp; / &nbsp; POWERFACTORY 2024</b><button id="lang">English</button></header>
+<h1 id="title"></h1><p id="intro"></p>
+<div class="wide"><div style="min-width:720px"><!--FIGURE--></div></div>
+<p id="note"></p><hr>
+<div class="row"><h2 id="heading"></h2><select aria-label="Dispatch / 调度工况" id="mode"></select><span id="score"></span></div>
+<p id="criteria"></p><div class="wide"><table><thead id="columns"></thead><tbody id="body"></tbody></table></div>
+<details><summary id="help"></summary><p id="method"></p></details>
+<script>
+const rows=/*RESULTS*/;
+let en=false,index=1;
+const el=k=>document.getElementById(k),tr=(a,b)=>en?b:a;
+const msg={OK:['通过','Pass'],PLANT_LOST:['场站失去送出通道','Plant disconnected'],LOW_V:['低电压','Undervoltage'],HIGH_V:['高电压','Overvoltage'],OVERLOAD:['支路过载','Overload'],PCS_CURRENT:['储能变流器过流','PCS overcurrent']};
+function render(){
+ document.documentElement.lang=en?'en':'zh-CN';
+ el('lang').textContent=tr('English','中文');
+ el('title').textContent=tr('失去一回线路后，储能能撑多久？','How long can storage relieve a circuit outage?');
+ el('intro').textContent=tr('100 MW 光伏与 50 MW / 200 MWh 储能并网至 132 kV。左图为 3 秒 RMS 仿真。右图从电池已有 80% 电量、A 回线已退出开始，跟踪 2 小时潮流。','100 MW PV and a 50 MW / 200 MWh battery connect at 132 kV. The three-second RMS run is on the left. The two-hour AC study on the right starts at 80% SOC with A already open.');
+ el('note').textContent=tr('充电或限发后仍有约 0.60 秒过载。按 30 MW 恒功率充电，41 分 40 秒到达上限。提前 30 秒启动联动，能避免停充后再次过载，代价是两小时内限发 39.17 MWh。','Charging or curtailment still leaves about 0.60 s above rating. At 30 MW the battery reaches its limit in 41 min 40 s. Starting the transfer 30 s early prevents a second overload at the cost of 39.17 MWh curtailed over two hours.');
+ el('heading').textContent=tr('单支路退出筛查','Single-branch outage screening');
+ el('mode').innerHTML=tr(['正午满发','正午充电','满电限发','晚峰放电','夜间充电'],['Noon PV','Noon charging','PV curtailed','Evening discharge','Night charging']).map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('');
+ el('mode').value=index;
+ el('criteria').textContent=tr('电压范围 0.95–1.05 pu，支路电流和储能变流器电流不超过额定值，同时检查电源出力和场站连通性。表内仅列带电部分的极值。','Study limits include 0.95–1.05 pu, rated branch and PCS current, source dispatch and plant connectivity. Extrema refer to energized equipment.');
+ el('score').textContent=rows[index].filter(r=>r.Status=='OK').length+tr(' / 13 通过',' / 13 passed');
+ el('columns').innerHTML='<tr>'+tr(['退出元件','最低电压 / pu','母线','最高电压 / pu','最重支路','负载率','筛查结果'],['Outage','Min / pu','Bus','Max / pu','Top branch','Loading','Result']).map(t=>'<th>'+t+'</th>').join('')+'</tr>';
+ el('body').innerHTML=rows[index].map(r=>'<tr class="'+(r.Status=='OK'?'ok':'')+'">'+[r.Outage,(+r.MinV_pu).toFixed(4),r.MinBus,(+r.MaxV_pu).toFixed(4),r.PeakBranch,(+r.Peak_pct).toFixed(1)+'%',r.Status.split('|').map(s=>msg[s]?msg[s][+en]:s).join(' · ')].map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('');
+ el('help').textContent=tr('计算边界与复核','Scope and reproducibility');
+ el('method').textContent=tr('教学用合成网络。表格使用固定无功、未投入五号电容。07 和 08 的调压措施另见工程。动态响应为预置事件，未进行实际厂家控制、保护整定或合规验证。数值来自随附 CSV，切换仅显示已算结果。','Synthetic study with fixed Q and shunt off in the table. See cases 07 and 08 for voltage control. The RMS model uses scheduled events. OEM controls, protection coordination and compliance remain unverified. Switching displays precomputed CSV results.');
+}
+el('mode').onchange=e=>{index=Number(e.target.value);render()};
+el('lang').onclick=()=>{en=!en;render()};render();
+</script></body></html>

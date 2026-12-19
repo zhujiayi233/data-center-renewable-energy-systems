@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg baseProfile='full' height='100.000000%' version='1.1' viewBox='0.000000 0.000000 1753.000000 1240.000000' width='100.000000%' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'>
+
+
+  <defs>
+    <clipPath id='clipPath-01'>
+      <polygon points='0.000000 1240.157480, 0.000000 0.000000, 1753.937008 0.000000, 1753.937008 1240.157480' />
+    </clipPath>
+  </defs>
+
+  <g clip-path='url(#clipPath-01)'>
+    <g id='Page Layer'>
+      <polygon fill='#ffffff' points='0.500000 0.500000, 0.500000 1239.500000, 1752.500000 1239.500000, 1752.500000 0.500000' stroke='#808080' stroke-width='1.000000' />
+    </g>
+    <g id='Net elements'>
+      <g id='Grid Resilience\T2 125 MVA.ElmTr2'>
+        <polyline fill='none' points='1472.761920 775.098444, 1472.761920 645.915378' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1472.761920 826.771670, 1472.761920 955.954736' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1472.761920 775.068916, 1472.761920 776.651593' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1472.761920' cy='792.147360' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1472.761920' cy='809.722753' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1472.761920 826.801198, 1472.761920 825.218520' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\B  30 km.ElmLne'>
+        <polyline fill='none' points='1576.113634 477.977392, 1576.113634 310.039407' stroke='#f8500b' stroke-width='1.000000' />
+        <polyline fill='none' points='1576.113634 477.977392, 1576.113634 645.915378' stroke='#f8500b' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\A  30 km.ElmLne'>
+        <polyline fill='none' points='1369.410206 477.977392, 1369.410206 310.039407' stroke='#808080' stroke-width='1.000000' />
+        <polyline fill='none' points='1369.410206 477.977392, 1369.410206 645.915378' stroke='#808080' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\T1 180 MVA.ElmTr2'>
+        <polyline fill='none' points='1188.544707 155.019728, 981.841280 155.019728, 981.841280 361.712633' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1240.220564 155.019728, 1472.761920 155.019728, 1472.761920 310.039407' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1188.515178 155.019728, 1190.097936 155.019728' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1205.594492' cy='155.019728' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1223.170780' cy='155.019728' fill='none' rx='15.531696' ry='15.530905' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1240.250093 155.019728, 1238.667336 155.019728' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\9-4.ElmLne'>
+        <polyline fill='none' points='620.110282 206.692954, 826.813709 206.692954, 826.813709 361.712633' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='620.110282 206.692954, 413.406855 206.692954, 413.406855 361.712633' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\8-9.ElmLne'>
+        <polyline fill='none' points='930.165423 516.732312, 930.165423 671.751991' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='930.165423 516.732312, 930.165423 361.712633' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\8-G2.ElmLne'>
+        <polyline fill='none' points='1059.355065 516.732312, 981.841280 516.732312, 981.841280 671.751991' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1059.355065 516.732312, 1136.868850 516.732312, 1136.868850 671.751991' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\7-8.ElmLne'>
+        <polyline fill='none' points='930.165423 826.771670, 930.165423 981.791349' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='930.165423 826.771670, 930.165423 671.751991' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\6-7.ElmLne'>
+        <polyline fill='none' points='645.948211 1136.811028, 465.082712 1136.811028, 465.082712 981.791349' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='645.948211 1136.811028, 826.813709 1136.811028, 826.813709 981.791349' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G3-6.ElmLne'>
+        <polyline fill='none' points='245.460320 826.771670, 129.189642 826.771670, 129.189642 981.791349' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='245.460320 826.771670, 361.730998 826.771670, 361.730998 981.791349' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\5-6.ElmLne'>
+        <polyline fill='none' points='465.082712 826.771670, 465.082712 671.751991' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='465.082712 826.771670, 465.082712 981.791349' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\4-5.ElmLne'>
+        <polyline fill='none' points='465.082712 516.732312, 465.082712 361.712633' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='465.082712 516.732312, 465.082712 671.751991' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G1-4.ElmLne'>
+        <polyline fill='none' points='245.460320 516.732312, 129.189642 516.732312, 129.189642 361.712633' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='245.460320 516.732312, 361.730998 516.732312, 361.730998 361.712633' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\BESS 50 MW.ElmGenstat'>
+        <polyline fill='none' points='1576.113634 1110.974415, 1576.113634 955.954736' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1576.113634 1110.944887, 1576.113634 1112.007879' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1576.113634' cy='1136.811028' fill='none' rx='16.535684' ry='16.534842' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1576.113634 1124.409453, 1576.113634 1133.858272' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1565.483172 1133.858272, 1586.744096 1133.858272' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1583.200608 1126.181107, 1583.200608 1130.905516' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1580.838283 1128.543312, 1585.562933 1128.543312' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1580.838283 1145.078744, 1585.562933 1145.078744' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1571.388984 1139.763784, 1580.838283 1139.763784' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1576.113634 1139.763784, 1576.113634 1148.622051' stroke='#000000' stroke-width='1.181162' />
+        <polyline fill='none' points='1580.247702 1120.275595, 1580.247702 1112.007879, 1571.979565 1112.007879, 1571.979565 1120.275595, 1580.247702 1112.007879' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1576.704215 1117.322840, 1579.066540 1117.322840' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1576.704215 1118.503942, 1579.066540 1118.503942' stroke='#000000' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='6.685485' text-anchor='start' x='1571.637181' y='1116.749172'>~</text>
+      </g>
+      <g id='Grid Resilience\PV 100 MW.ElmGenstat'>
+        <polyline fill='none' points='1369.410206 1110.974415, 1369.410206 955.954736' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1369.410206 1110.944887, 1369.410206 1112.007879' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1369.410206 1112.007879, 1369.410206 1120.275595' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1357.598582 1120.275595, 1381.221831 1120.275595, 1381.221831 1153.346460, 1357.598582 1153.346460, 1357.598582 1120.275595, 1369.410206 1133.858272, 1381.221831 1120.275595' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1369.410206 1110.944887, 1369.410206 1120.275595' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\Load 9.ElmLod'>
+        <polyline fill='none' points='826.813709 490.895699, 826.813709 361.712633' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='826.813709 510.272864, 826.813709 490.866172' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='819.059378 510.272864, 834.568041 510.272864, 826.813709 529.653572, 819.059378 510.272864' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\C5 10 Mvar.ElmShnt'>
+        <polyline fill='none' points='400.487891 568.405539, 400.487891 671.751991' stroke='#808080' stroke-width='1.000000' />
+        <polyline fill='none' points='400.487891 568.435066, 400.487891 547.765776' stroke='#808080' stroke-width='1.000000' />
+        <polyline fill='none' points='410.823062 547.765776, 390.152719 547.765776' stroke='#808080' stroke-width='1.000000' />
+        <polyline fill='none' points='410.823062 543.088610, 390.152719 543.088610' stroke='#808080' stroke-width='1.000000' />
+        <polyline fill='none' points='400.487891 543.088610, 400.487891 538.435067' stroke='#808080' stroke-width='1.000000' />
+        <polyline fill='none' points='408.242222 538.435067, 392.733559 538.435067' stroke='#808080' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\Load 7.ElmLod'>
+        <polyline fill='none' points='930.165423 1110.974415, 930.165423 981.791349' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='930.165423 1130.351579, 930.165423 1110.944887' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='922.411092 1130.351579, 937.919755 1130.351579, 930.165423 1149.732287, 922.411092 1130.351579' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\Load 5.ElmLod'>
+        <polyline fill='none' points='400.487891 775.098444, 400.487891 671.751991' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='400.487891 794.475608, 400.487891 775.068916' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='392.733559 794.475608, 408.242222 794.475608, 400.487891 813.856316, 392.733559 794.475608' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G3.ElmXnet'>
+        <polyline fill='none' points='129.189642 1110.974415, 129.189642 981.791349' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='129.189642 1123.889768, 129.189642 1110.944887' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='109.810900 1123.889768, 148.568384 1123.889768, 148.568384 1149.732287, 109.810900 1149.732287, 109.810900 1123.889768' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='129.189642 1123.889768, 148.568384 1136.811028, 129.189642 1149.732287, 109.810900 1136.811028, 129.189642 1123.889768' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='148.568384 1123.889768, 109.810900 1149.732287' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='148.568384 1149.732287, 109.810900 1123.889768' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G2.ElmXnet'>
+        <polyline fill='none' points='1136.868850 800.935057, 1136.868850 671.751991' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1136.868850 813.850411, 1136.868850 800.905529' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1117.490109 813.850411, 1156.247592 813.850411, 1156.247592 839.692929, 1117.490109 839.692929, 1117.490109 813.850411' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1136.868850 813.850411, 1156.247592 826.771670, 1136.868850 839.692929, 1117.490109 826.771670, 1136.868850 813.850411' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1156.247592 813.850411, 1117.490109 839.692929' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='1156.247592 839.692929, 1117.490109 813.850411' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G1 - Slack.ElmXnet'>
+        <polyline fill='none' points='129.189642 232.529568, 129.189642 361.712633' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='129.189642 219.614214, 129.189642 232.559095' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='148.568384 219.614214, 109.810900 219.614214, 109.810900 193.771695, 148.568384 193.771695, 148.568384 219.614214' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='129.189642 219.614214, 109.810900 206.692954, 129.189642 193.771695, 148.568384 206.692954, 129.189642 219.614214' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='109.810900 219.614214, 148.568384 193.771695' stroke='#000000' stroke-width='1.000000' />
+        <polyline fill='none' points='109.810900 193.771695, 148.568384 219.614214' stroke='#000000' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\12 AC 33 kV.ElmTerm'>
+        <polyline fill='none' points='1304.751399 955.954736, 1640.772440 955.954736' stroke='#00c313' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\11 POI 132 kV.ElmTerm'>
+        <polyline fill='none' points='1317.675291 645.915378, 1627.848549 645.915378' stroke='#00c417' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\10 Grid 132 kV.ElmTerm'>
+        <polyline fill='none' points='1317.675291 310.039407, 1627.848549 310.039407' stroke='#00cc34' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\Bus 09.ElmTerm'>
+        <polyline fill='none' points='749.250712 361.712633, 1007.728420 361.712633' stroke='#00c722' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\Bus 08.ElmTerm'>
+        <polyline fill='none' points='749.250712 671.751991, 1007.728420 671.751991' stroke='#6ad92a' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\Bus 07.ElmTerm'>
+        <polyline fill='none' points='775.098477 981.791349, 981.880655 981.791349' stroke='#35cc15' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\Bus 06.ElmTerm'>
+        <polyline fill='none' points='310.015766 981.791349, 516.797944 981.791349' stroke='#87e036' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\Bus 05.ElmTerm'>
+        <polyline fill='none' points='310.015766 671.751991, 516.797944 671.751991' stroke='#23c80e' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\Bus 04.ElmTerm'>
+        <polyline fill='none' points='310.015766 361.712633, 516.797944 361.712633' stroke='#62d727' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\Bus 03.ElmTerm'>
+        <polyline fill='none' points='77.494098 981.791349, 180.885187 981.791349' stroke='#65d828' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\Bus 02.ElmTerm'>
+        <polyline fill='none' points='1085.173306 671.751991, 1188.564395 671.751991' stroke='#65d828' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\Bus 01.ElmTerm'>
+        <polyline fill='none' points='77.494098 361.712633, 180.885187 361.712633' stroke='#98e53d' stroke-width='2.586746' />
+      </g>
+      <g id='Grid Resilience\T2 125 MVA.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='1468.886231 662.709176, 1468.886231 654.958193, 1476.637609 654.958193, 1476.637609 662.709176' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1472.761920' cy='645.915378' fill='#00c417' rx='4.133478' ry='4.133268' stroke='#00c417' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1476.637609 939.160937, 1476.637609 946.911921, 1468.886231 946.911921, 1468.886231 939.160937' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1472.761920' cy='955.954736' fill='#00c313' rx='4.133478' ry='4.133268' stroke='#00c313' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\B  30 km.ElmLne::LineAttribs'>
+        <polygon fill='#f8500b' points='1572.237944 326.833206, 1572.237944 319.082222, 1579.989323 319.082222, 1579.989323 326.833206' stroke='#f8500b' stroke-width='1.000000' />
+        <ellipse cx='1576.113634' cy='310.039407' fill='#00cc34' rx='4.133478' ry='4.133268' stroke='#00cc34' stroke-width='1.000000' />
+        <polygon fill='#f8500b' points='1579.989323 629.121579, 1579.989323 636.872563, 1572.237944 636.872563, 1572.237944 629.121579' stroke='#f8500b' stroke-width='1.000000' />
+        <ellipse cx='1576.113634' cy='645.915378' fill='#00c417' rx='4.133478' ry='4.133268' stroke='#00c417' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\A  30 km.ElmLne::LineAttribs'>
+        <polygon fill='#ffffff' points='1365.534517 326.833206, 1365.534517 319.082222, 1373.285896 319.082222, 1373.285896 326.833206' stroke='none' />
+        <polygon fill='none' points='1365.534517 326.833206, 1365.534517 319.082222, 1373.285896 319.082222, 1373.285896 326.833206' stroke='#808080' stroke-width='1.000000' />
+        <ellipse cx='1369.410206' cy='310.039407' fill='#00cc34' rx='4.133478' ry='4.133268' stroke='#00cc34' stroke-width='1.000000' />
+        <polygon fill='#ffffff' points='1373.285896 629.121579, 1373.285896 636.872563, 1365.534517 636.872563, 1365.534517 629.121579' stroke='none' />
+        <polygon fill='none' points='1373.285896 629.121579, 1373.285896 636.872563, 1365.534517 636.872563, 1365.534517 629.121579' stroke='#808080' stroke-width='1.000000' />
+        <ellipse cx='1369.410206' cy='645.915378' fill='#00c417' rx='4.133478' ry='4.133268' stroke='#00c417' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\T1 180 MVA.ElmTr2::LineAttribs'>
+        <polygon fill='#000000' points='985.716969 344.918835, 985.716969 352.669819, 977.965591 352.669819, 977.965591 344.918835' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='981.841280' cy='361.712633' fill='#00c722' rx='4.133478' ry='4.133268' stroke='#00c722' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1476.637609 293.245608, 1476.637609 300.996592, 1468.886231 300.996592, 1468.886231 293.245608' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1472.761920' cy='310.039407' fill='#00cc34' rx='4.133478' ry='4.133268' stroke='#00cc34' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\9-4.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='830.689399 344.918835, 830.689399 352.669819, 822.938020 352.669819, 822.938020 344.918835' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='826.813709' cy='361.712633' fill='#00c722' rx='4.133478' ry='4.133268' stroke='#00c722' stroke-width='1.000000' />
+        <polygon fill='#000000' points='417.282544 344.918835, 417.282544 352.669819, 409.531165 352.669819, 409.531165 344.918835' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='413.406855' cy='361.712633' fill='#62d727' rx='4.133478' ry='4.133268' stroke='#62d727' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\8-9.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='934.041112 654.958193, 934.041112 662.709176, 926.289734 662.709176, 926.289734 654.958193' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='930.165423' cy='671.751991' fill='#6ad92a' rx='4.133478' ry='4.133268' stroke='#6ad92a' stroke-width='1.000000' />
+        <polygon fill='#000000' points='926.289734 378.506432, 926.289734 370.755448, 934.041112 370.755448, 934.041112 378.506432' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='930.165423' cy='361.712633' fill='#00c722' rx='4.133478' ry='4.133268' stroke='#00c722' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\8-G2.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='985.716969 654.958193, 985.716969 662.709176, 977.965591 662.709176, 977.965591 654.958193' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='981.841280' cy='671.751991' fill='#6ad92a' rx='4.133478' ry='4.133268' stroke='#6ad92a' stroke-width='1.000000' />
+        <polygon fill='#000000' points='1140.744540 654.958193, 1140.744540 662.709176, 1132.993161 662.709176, 1132.993161 654.958193' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1136.868850' cy='671.751991' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\7-8.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='934.041112 964.997550, 934.041112 972.748534, 926.289734 972.748534, 926.289734 964.997550' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='930.165423' cy='981.791349' fill='#35cc15' rx='4.133478' ry='4.133268' stroke='#35cc15' stroke-width='1.000000' />
+        <polygon fill='#000000' points='926.289734 688.545790, 926.289734 680.794806, 934.041112 680.794806, 934.041112 688.545790' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='930.165423' cy='671.751991' fill='#6ad92a' rx='4.133478' ry='4.133268' stroke='#6ad92a' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\6-7.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='461.207022 998.585147, 461.207022 990.834163, 468.958401 990.834163, 468.958401 998.585147' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='465.082712' cy='981.791349' fill='#87e036' rx='4.133478' ry='4.133268' stroke='#87e036' stroke-width='1.000000' />
+        <polygon fill='#000000' points='822.938020 998.585147, 822.938020 990.834163, 830.689399 990.834163, 830.689399 998.585147' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='826.813709' cy='981.791349' fill='#35cc15' rx='4.133478' ry='4.133268' stroke='#35cc15' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G3-6.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='133.065331 964.997550, 133.065331 972.748534, 125.313953 972.748534, 125.313953 964.997550' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='129.189642' cy='981.791349' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+        <polygon fill='#000000' points='365.606687 964.997550, 365.606687 972.748534, 357.855309 972.748534, 357.855309 964.997550' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='361.730998' cy='981.791349' fill='#87e036' rx='4.133478' ry='4.133268' stroke='#87e036' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\5-6.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='461.207022 688.545790, 461.207022 680.794806, 468.958401 680.794806, 468.958401 688.545790' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='465.082712' cy='671.751991' fill='#23c80e' rx='4.133478' ry='4.133268' stroke='#23c80e' stroke-width='1.000000' />
+        <polygon fill='#000000' points='468.958401 964.997550, 468.958401 972.748534, 461.207022 972.748534, 461.207022 964.997550' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='465.082712' cy='981.791349' fill='#87e036' rx='4.133478' ry='4.133268' stroke='#87e036' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\4-5.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='461.207022 378.506432, 461.207022 370.755448, 468.958401 370.755448, 468.958401 378.506432' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='465.082712' cy='361.712633' fill='#62d727' rx='4.133478' ry='4.133268' stroke='#62d727' stroke-width='1.000000' />
+        <polygon fill='#000000' points='468.958401 654.958193, 468.958401 662.709176, 461.207022 662.709176, 461.207022 654.958193' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='465.082712' cy='671.751991' fill='#23c80e' rx='4.133478' ry='4.133268' stroke='#23c80e' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G1-4.ElmLne::LineAttribs'>
+        <polygon fill='#000000' points='125.313953 378.506432, 125.313953 370.755448, 133.065331 370.755448, 133.065331 378.506432' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='129.189642' cy='361.712633' fill='#98e53d' rx='4.133478' ry='4.133268' stroke='#98e53d' stroke-width='1.000000' />
+        <polygon fill='#000000' points='357.855309 378.506432, 357.855309 370.755448, 365.606687 370.755448, 365.606687 378.506432' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='361.730998' cy='361.712633' fill='#62d727' rx='4.133478' ry='4.133268' stroke='#62d727' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\BESS 50 MW.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='1572.237944 972.748534, 1572.237944 964.997550, 1579.989323 964.997550, 1579.989323 972.748534' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1576.113634' cy='955.954736' fill='#00c313' rx='4.133478' ry='4.133268' stroke='#00c313' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\PV 100 MW.ElmGenstat::LineAttribs'>
+        <polygon fill='#000000' points='1365.534517 972.748534, 1365.534517 964.997550, 1373.285896 964.997550, 1373.285896 972.748534' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1369.410206' cy='955.954736' fill='#00c313' rx='4.133478' ry='4.133268' stroke='#00c313' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\Load 9.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='822.938020 378.506432, 822.938020 370.755448, 830.689399 370.755448, 830.689399 378.506432' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='826.813709' cy='361.712633' fill='#00c722' rx='4.133478' ry='4.133268' stroke='#00c722' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\C5 10 Mvar.ElmShnt::LineAttribs'>
+        <polygon fill='#ffffff' points='404.363580 654.958193, 404.363580 662.709176, 396.612201 662.709176, 396.612201 654.958193' stroke='none' />
+        <polygon fill='none' points='404.363580 654.958193, 404.363580 662.709176, 396.612201 662.709176, 396.612201 654.958193' stroke='#808080' stroke-width='1.000000' />
+        <ellipse cx='400.487891' cy='671.751991' fill='#23c80e' rx='4.133478' ry='4.133268' stroke='#23c80e' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\Load 7.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='926.289734 998.585147, 926.289734 990.834163, 934.041112 990.834163, 934.041112 998.585147' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='930.165423' cy='981.791349' fill='#35cc15' rx='4.133478' ry='4.133268' stroke='#35cc15' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\Load 5.ElmLod::LineAttribs'>
+        <polygon fill='#000000' points='396.612201 688.545790, 396.612201 680.794806, 404.363580 680.794806, 404.363580 688.545790' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='400.487891' cy='671.751991' fill='#23c80e' rx='4.133478' ry='4.133268' stroke='#23c80e' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G3.ElmXnet::LineAttribs'>
+        <polygon fill='#000000' points='125.313953 998.585147, 125.313953 990.834163, 133.065331 990.834163, 133.065331 998.585147' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='129.189642' cy='981.791349' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G2.ElmXnet::LineAttribs'>
+        <polygon fill='#000000' points='1132.993161 688.545790, 1132.993161 680.794806, 1140.744540 680.794806, 1140.744540 688.545790' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='1136.868850' cy='671.751991' fill='#65d828' rx='4.133478' ry='4.133268' stroke='#65d828' stroke-width='1.000000' />
+      </g>
+      <g id='Grid Resilience\G1 - Slack.ElmXnet::LineAttribs'>
+        <polygon fill='#000000' points='133.065331 344.918835, 133.065331 352.669819, 125.313953 352.669819, 125.313953 344.918835' stroke='#000000' stroke-width='1.000000' />
+        <ellipse cx='129.189642' cy='361.712633' fill='#98e53d' rx='4.133478' ry='4.133268' stroke='#98e53d' stroke-width='1.000000' />
+      </g>
+    </g>
+    <g id='Labels'>
+      <g id='Grid Resilience\T2 125 MVA.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1421.499473,831.922757)' x='1421.499473' y='842.021182'>T2 125 MVA</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1432.720517,812.423750)' x='1432.720517' y='822.522175'>56.2</text>
+      </g>
+      <g id='Grid Resilience\B  30 km.ElmLne::NameBox 0'>
+        <text fill='#f8500b' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1543.675963,499.465577)' x='1543.675963' y='509.564002'>B  30 km</text>
+        <text fill='#f8500b' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1554.897007,489.466086)' x='1554.897007' y='499.564511'>87.8</text>
+      </g>
+      <g id='Grid Resilience\A  30 km.ElmLne::NameBox 0'>
+        <text fill='#808080' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1336.972536,499.965551)' x='1336.972536' y='510.063976'>A  30 km</text>
+        <text fill='#808080' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,1348.193580,486.466238)' x='1348.193580' y='496.564664'>0.0</text>
+      </g>
+      <g id='Grid Resilience\T1 180 MVA.ElmTr2::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1202.893358' y='125.079360'>39.0</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1183.393358' y='113.858887'>T1 180 MVA</text>
+      </g>
+      <g id='Grid Resilience\9-4.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='608.621004' y='195.576404'>15.8</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='611.121004' y='184.355932'>9-4</text>
+      </g>
+      <g id='Grid Resilience\8-9.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,908.949368,527.221056)' x='908.949368' y='537.319481'>20.1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,897.728324,525.721133)' x='897.728324' y='535.819558'>8-9</text>
+      </g>
+      <g id='Grid Resilience\8-G2.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1047.865787' y='505.615762'>48.9</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1046.365787' y='494.395290'>8-G2</text>
+      </g>
+      <g id='Grid Resilience\7-8.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,908.949368,838.260363)' x='908.949368' y='848.358788'>31.3</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,897.728324,835.760490)' x='897.728324' y='845.858916'>7-8</text>
+      </g>
+      <g id='Grid Resilience\6-7.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='634.458933' y='1125.694477'>21.3</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='636.958933' y='1114.474005'>6-7</text>
+      </g>
+      <g id='Grid Resilience\G3-6.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='233.971042' y='815.655120'>21.5</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='232.471042' y='804.434647'>G3-6</text>
+      </g>
+      <g id='Grid Resilience\5-6.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,432.645041,835.760490)' x='432.645041' y='845.858916'>5-6</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,443.866085,838.260363)' x='443.866085' y='848.358788'>30.8</text>
+      </g>
+      <g id='Grid Resilience\4-5.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,432.645041,525.721133)' x='432.645041' y='535.819558'>4-5</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' transform='rotate(270.000000,443.866085,528.221005)' x='443.866085' y='538.319431'>19.4</text>
+      </g>
+      <g id='Grid Resilience\G1-4.ElmLne::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='234.971042' y='505.615762'>24.1</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='232.471042' y='494.395290'>G1-4</text>
+      </g>
+      <g id='Grid Resilience\BESS 50 MW.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1543.113634' y='1168.529531'>BESS 50 MW</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1567.613634' y='1179.750003'>0.0</text>
+      </g>
+      <g id='Grid Resilience\PV 100 MW.ElmGenstat::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1339.910206' y='1168.529531'>PV 100 MW</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1357.910206' y='1179.750003'>70.0</text>
+      </g>
+      <g id='Grid Resilience\Load 9.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='809.313709' y='548.450815'>Load 9</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='824.813709' y='559.671288'> </text>
+      </g>
+      <g id='Grid Resilience\C5 10 Mvar.ElmShnt::NameBox 0'>
+        <text fill='#808080' font-family='Arial' font-size='11.220472' text-anchor='start' x='398.487891' y='513.366742'> </text>
+        <text fill='#808080' font-family='Arial' font-size='11.220472' text-anchor='start' x='371.987891' y='502.146269'>C5 10 Mvar</text>
+      </g>
+      <g id='Grid Resilience\Load 7.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='912.665423' y='1168.529531'>Load 7</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='928.165423' y='1179.750003'> </text>
+      </g>
+      <g id='Grid Resilience\Load 5.ElmLod::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='382.987891' y='832.653560'>Load 5</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='398.487891' y='843.874032'> </text>
+      </g>
+      <g id='Grid Resilience\G3.ElmXnet::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='121.189642' y='1168.529531'>G3</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='127.189642' y='1179.750003'> </text>
+      </g>
+      <g id='Grid Resilience\G2.ElmXnet::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1128.868850' y='858.490173'>G2</text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='1134.868850' y='869.710646'> </text>
+      </g>
+      <g id='Grid Resilience\G1 - Slack.ElmXnet::NameBox 0'>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='127.189642' y='183.951400'> </text>
+        <text fill='#000000' font-family='Arial' font-size='11.220472' text-anchor='start' x='103.189642' y='172.730928'>G1 - Slack</text>
+      </g>
+      <g id='Grid Resilience\12 AC 33 kV.ElmTerm::NameBox 0'>
+        <text fill='#00c313' font-family='Arial' font-size='15.354331' text-anchor='start' x='1219.939690' y='960.546271'>12 AC 33 kV</text>
+      </g>
+      <g id='Grid Resilience\11 POI 132 kV.ElmTerm::NameBox 0'>
+        <text fill='#00c417' font-family='Arial' font-size='15.354331' text-anchor='start' x='1219.858660' y='650.506914'>11 POI 132 kV</text>
+      </g>
+      <g id='Grid Resilience\10 Grid 132 kV.ElmTerm::NameBox 0'>
+        <text fill='#00cc34' font-family='Arial' font-size='15.354331' text-anchor='start' x='1217.858660' y='314.630943'>10 Grid 132 kV</text>
+      </g>
+      <g id='Grid Resilience\Bus 09.ElmTerm::NameBox 0'>
+        <text fill='#00c722' font-family='Arial' font-size='15.354331' text-anchor='start' x='698.424238' y='366.304169'>Bus 09</text>
+      </g>
+      <g id='Grid Resilience\Bus 08.ElmTerm::NameBox 0'>
+        <text fill='#6ad92a' font-family='Arial' font-size='15.354331' text-anchor='start' x='698.424238' y='676.343527'>Bus 08</text>
+      </g>
+      <g id='Grid Resilience\Bus 07.ElmTerm::NameBox 0'>
+        <text fill='#35cc15' font-family='Arial' font-size='15.354331' text-anchor='start' x='724.262160' y='986.382884'>Bus 07</text>
+      </g>
+      <g id='Grid Resilience\Bus 06.ElmTerm::NameBox 0'>
+        <text fill='#87e036' font-family='Arial' font-size='15.354331' text-anchor='start' x='259.179449' y='986.382884'>Bus 06</text>
+      </g>
+      <g id='Grid Resilience\Bus 05.ElmTerm::NameBox 0'>
+        <text fill='#23c80e' font-family='Arial' font-size='15.354331' text-anchor='start' x='259.179449' y='676.343527'>Bus 05</text>
+      </g>
+      <g id='Grid Resilience\Bus 04.ElmTerm::NameBox 0'>
+        <text fill='#62d727' font-family='Arial' font-size='15.354331' text-anchor='start' x='259.179449' y='366.304169'>Bus 04</text>
+      </g>
+      <g id='Grid Resilience\Bus 03.ElmTerm::NameBox 0'>
+        <text fill='#65d828' font-family='Arial' font-size='15.354331' text-anchor='start' x='26.638094' y='986.382884'>Bus 03</text>
+      </g>
+      <g id='Grid Resilience\Bus 02.ElmTerm::NameBox 0'>
+        <text fill='#65d828' font-family='Arial' font-size='15.354331' text-anchor='start' x='1034.317303' y='676.343527'>Bus 02</text>
+      </g>
+      <g id='Grid Resilience\Bus 01.ElmTerm::NameBox 0'>
+        <text fill='#98e53d' font-family='Arial' font-size='15.354331' text-anchor='start' x='28.638094' y='366.304169'>Bus 01</text>
+      </g>
+    </g>
+    <g id='Results'>
+      <g id='Grid Resilience\T2 125 MVA.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='1451.649715 703.877975, 1493.874125 703.877975, 1493.874125 671.751991, 1451.649715 671.751991' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1461.261920' y='682.145692'>-69.8</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1465.261920' y='691.594511'>4.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1460.261920' y='701.043330'>0.307</text>
+      </g>
+      <g id='Grid Resilience\T2 125 MVA.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1493.874125 897.992138, 1451.649715 897.992138, 1451.649715 930.118123, 1493.874125 930.118123' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1460.761920' y='927.283958'>1.229</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1465.261920' y='917.835139'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1462.761920' y='908.386320'>70.0</text>
+      </g>
+      <g id='Grid Resilience\B  30 km.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='1555.001429 368.002004, 1597.225838 368.002004, 1597.225838 335.876020, 1555.001429 335.876020' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1564.613634' y='346.269721'>-69.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1568.613634' y='355.718540'>6.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1563.613634' y='365.167359'>0.307</text>
+      </g>
+      <g id='Grid Resilience\B  30 km.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='1597.225838 587.952781, 1555.001429 587.952781, 1555.001429 620.078765, 1597.225838 620.078765' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1563.613634' y='617.244600'>0.307</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1567.113634' y='607.795781'>-4.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1566.113634' y='598.346962'>69.8</text>
+      </g>
+      <g id='Grid Resilience\A  30 km.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='1348.298002 368.002004, 1390.522411 368.002004, 1390.522411 335.876020, 1348.298002 335.876020' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1361.910206' y='346.269721'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1361.910206' y='355.718540'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1356.910206' y='365.167359'>0.000</text>
+      </g>
+      <g id='Grid Resilience\A  30 km.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='1390.522411 587.952781, 1348.298002 587.952781, 1348.298002 620.078765, 1390.522411 620.078765' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1356.910206' y='617.244600'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1361.910206' y='607.795781'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1361.910206' y='598.346962'>0.0</text>
+      </g>
+      <g id='Grid Resilience\T1 180 MVA.ElmTr2::ResultBox 1'>
+        <polygon fill='#ffffff' points='1002.953485 303.750036, 960.729075 303.750036, 960.729075 335.876020, 1002.953485 335.876020' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='969.341280' y='333.041856'>0.117</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='974.341280' y='323.593037'>9.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='970.841280' y='314.144218'>-69.1</text>
+      </g>
+      <g id='Grid Resilience\T1 180 MVA.ElmTr2::ResultBox 2'>
+        <polygon fill='#ffffff' points='1493.874125 252.076810, 1451.649715 252.076810, 1451.649715 284.202794, 1493.874125 284.202794' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1460.261920' y='281.368629'>0.307</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1463.761920' y='271.919810'>-6.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1462.761920' y='262.470991'>69.2</text>
+      </g>
+      <g id='Grid Resilience\9-4.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='847.925914 303.750036, 805.701505 303.750036, 805.701505 335.876020, 847.925914 335.876020' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='814.313709' y='333.041856'>0.066</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='815.313709' y='323.593037'>-37.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='815.313709' y='314.144218'>-10.9</text>
+      </g>
+      <g id='Grid Resilience\9-4.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='434.519059 303.750036, 392.294650 303.750036, 392.294650 335.876020, 434.519059 335.876020' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='400.906855' y='333.041856'>0.038</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='403.406855' y='323.593037'>20.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='403.906855' y='314.144218'>11.0</text>
+      </g>
+      <g id='Grid Resilience\8-9.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='951.277628 613.789394, 909.053218 613.789394, 909.053218 645.915378, 951.277628 645.915378' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='917.665423' y='643.081213'>0.076</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='921.165423' y='633.632394'>-6.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='920.165423' y='624.183575'>45.8</text>
+      </g>
+      <g id='Grid Resilience\8-9.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='909.053218 419.675231, 951.277628 419.675231, 951.277628 387.549246, 909.053218 387.549246' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='919.165423' y='397.942947'>-45.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='918.665423' y='407.391766'>-21.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='917.165423' y='416.840585'>0.084</text>
+      </g>
+      <g id='Grid Resilience\8-G2.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='1002.953485 613.789394, 960.729075 613.789394, 960.729075 645.915378, 1002.953485 645.915378' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='969.341280' y='643.081213'>0.205</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='974.841280' y='633.632394'>6.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='967.841280' y='624.183575'>-124.7</text>
+      </g>
+      <g id='Grid Resilience\8-G2.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='1157.981055 613.789394, 1115.756646 613.789394, 1115.756646 645.915378, 1157.981055 645.915378' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1124.368850' y='643.081213'>0.205</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1129.368850' y='633.632394'>3.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1124.868850' y='624.183575'>124.7</text>
+      </g>
+      <g id='Grid Resilience\7-8.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='951.277628 923.828751, 909.053218 923.828751, 909.053218 955.954736, 951.277628 955.954736' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='918.165423' y='953.120571'>0.131</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='918.665423' y='943.671752'>-10.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='918.165423' y='934.222933'>-78.4</text>
+      </g>
+      <g id='Grid Resilience\7-8.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='909.053218 729.714588, 951.277628 729.714588, 951.277628 697.588604, 909.053218 697.588604' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='920.165423' y='707.982305'>78.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='921.665423' y='717.431124'>-0.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='917.665423' y='726.879943'>0.129</text>
+      </g>
+      <g id='Grid Resilience\6-7.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='443.970507 1039.753946, 486.194916 1039.753946, 486.194916 1007.627962, 443.970507 1007.627962' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='455.082712' y='1018.021663'>21.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='457.582712' y='1027.470482'>3.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='452.582712' y='1036.919301'>0.036</text>
+      </g>
+      <g id='Grid Resilience\6-7.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='805.701505 1039.753946, 847.925914 1039.753946, 847.925914 1007.627962, 805.701505 1007.627962' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='815.313709' y='1018.021663'>-21.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='815.813709' y='1027.470482'>-24.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='813.813709' y='1036.919301'>0.054</text>
+      </g>
+      <g id='Grid Resilience\G3-6.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='150.301847 923.828751, 108.077437 923.828751, 108.077437 955.954736, 150.301847 955.954736' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='116.689642' y='953.120571'>0.108</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='118.189642' y='943.671752'>-10.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='119.189642' y='934.222933'>65.0</text>
+      </g>
+      <g id='Grid Resilience\G3-6.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='382.843203 923.828751, 340.618793 923.828751, 340.618793 955.954736, 382.843203 955.954736' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='349.230998' y='953.120571'>0.108</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='352.230998' y='943.671752'>12.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='350.230998' y='934.222933'>-65.0</text>
+      </g>
+      <g id='Grid Resilience\5-6.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='443.970507 729.714588, 486.194916 729.714588, 486.194916 697.588604, 443.970507 697.588604' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='453.582712' y='707.982305'>-42.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='453.082712' y='717.431124'>-18.4</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='452.582712' y='726.879943'>0.077</text>
+      </g>
+      <g id='Grid Resilience\5-6.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='486.194916 923.828751, 443.970507 923.828751, 443.970507 955.954736, 486.194916 955.954736' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='452.582712' y='953.120571'>0.075</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='453.582712' y='943.671752'>-15.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='454.582712' y='934.222933'>43.4</text>
+      </g>
+      <g id='Grid Resilience\4-5.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='443.970507 419.675231, 486.194916 419.675231, 486.194916 387.549246, 443.970507 387.549246' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='455.082712' y='397.942947'>47.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='456.082712' y='407.391766'>-2.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='452.582712' y='416.840585'>0.078</text>
+      </g>
+      <g id='Grid Resilience\4-5.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='486.194916 613.789394, 443.970507 613.789394, 443.970507 645.915378, 486.194916 645.915378' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='453.082712' y='643.081213'>0.081</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='453.582712' y='633.632394'>-11.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='453.582712' y='624.183575'>-47.3</text>
+      </g>
+      <g id='Grid Resilience\G1-4.ElmLne::ResultBox 1'>
+        <polygon fill='#ffffff' points='108.077437 419.675231, 150.301847 419.675231, 150.301847 387.549246, 108.077437 387.549246' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='119.189642' y='397.942947'>58.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='119.189642' y='407.391766'>20.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='117.189642' y='416.840585'>0.101</text>
+      </g>
+      <g id='Grid Resilience\G1-4.ElmLne::ResultBox 2'>
+        <polygon fill='#ffffff' points='340.618793 419.675231, 382.843203 419.675231, 382.843203 387.549246, 340.618793 387.549246' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='350.230998' y='397.942947'>-58.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='350.730998' y='407.391766'>-18.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='349.730998' y='416.840585'>0.101</text>
+      </g>
+      <g id='Grid Resilience\BESS 50 MW.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='1555.001429 1013.917333, 1597.225838 1013.917333, 1597.225838 981.791349, 1555.001429 981.791349' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1568.613634' y='992.185050'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1568.613634' y='1001.633869'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1563.613634' y='1011.082687'>0.000</text>
+      </g>
+      <g id='Grid Resilience\PV 100 MW.ElmGenstat::ResultBox 1'>
+        <polygon fill='#ffffff' points='1348.298002 1013.917333, 1390.522411 1013.917333, 1390.522411 981.791349, 1348.298002 981.791349' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1359.410206' y='992.185050'>70.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1361.910206' y='1001.633869'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1357.410206' y='1011.082687'>1.229</text>
+      </g>
+      <g id='Grid Resilience\Load 9.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='805.701505 419.675231, 847.925914 419.675231, 847.925914 387.549246, 805.701505 387.549246' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='814.813709' y='397.942947'>125.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='816.813709' y='407.391766'>50.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='814.313709' y='416.840585'>0.227</text>
+      </g>
+      <g id='Grid Resilience\C5 10 Mvar.ElmShnt::ResultBox 1'>
+        <polygon fill='#ffffff' points='421.600095 613.789394, 379.375686 613.789394, 379.375686 645.915378, 421.600095 645.915378' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='387.987891' y='643.081213'>0.000</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='392.987891' y='633.632394'>0.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='392.987891' y='624.183575'>0.0</text>
+      </g>
+      <g id='Grid Resilience\Load 7.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='909.053218 1039.753946, 951.277628 1039.753946, 951.277628 1007.627962, 909.053218 1007.627962' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='918.165423' y='1018.021663'>100.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='920.165423' y='1027.470482'>35.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='917.665423' y='1036.919301'>0.175</text>
+      </g>
+      <g id='Grid Resilience\Load 5.ElmLod::ResultBox 1'>
+        <polygon fill='#ffffff' points='379.375686 729.714588, 421.600095 729.714588, 421.600095 697.588604, 379.375686 697.588604' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='390.487891' y='707.982305'>90.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='390.487891' y='717.431124'>30.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='387.987891' y='726.879943'>0.158</text>
+      </g>
+      <g id='Grid Resilience\G3.ElmXnet::ResultBox 1'>
+        <polygon fill='#ffffff' points='108.077437 1039.753946, 150.301847 1039.753946, 150.301847 1007.627962, 108.077437 1007.627962' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='119.189642' y='1018.021663'>65.0</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='118.189642' y='1027.470482'>-10.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='116.689642' y='1036.919301'>0.108</text>
+      </g>
+      <g id='Grid Resilience\G2.ElmXnet::ResultBox 1'>
+        <polygon fill='#ffffff' points='1115.756646 729.714588, 1157.981055 729.714588, 1157.981055 697.588604, 1115.756646 697.588604' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1124.868850' y='707.982305'>124.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1129.368850' y='717.431124'>3.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1124.368850' y='726.879943'>0.205</text>
+      </g>
+      <g id='Grid Resilience\G1 - Slack.ElmXnet::ResultBox 1'>
+        <polygon fill='#ffffff' points='150.301847 303.750036, 108.077437 303.750036, 108.077437 335.876020, 150.301847 335.876020' stroke='none' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='117.189642' y='333.041856'>0.101</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='119.189642' y='323.593037'>20.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='119.189642' y='314.144218'>58.7</text>
+      </g>
+      <g id='Grid Resilience\12 AC 33 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='1304.815379 989.374027, 1347.039789 989.374027, 1347.039789 957.248043, 1304.815379 957.248043' stroke='#00c313' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1315.927584' y='967.641744'>32.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1316.427584' y='977.090562'>1.00</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1318.427584' y='986.539381'>6.7</text>
+      </g>
+      <g id='Grid Resilience\11 POI 132 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='1317.734349 679.334669, 1359.958759 679.334669, 1359.958759 647.208685, 1317.734349 647.208685' stroke='#00c417' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1326.346554' y='657.602386'>131.4</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1329.346554' y='667.051205'>1.00</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1331.346554' y='676.500024'>3.2</text>
+      </g>
+      <g id='Grid Resilience\10 Grid 132 kV.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='1317.734349 343.458698, 1359.958759 343.458698, 1359.958759 311.332714, 1317.734349 311.332714' stroke='#00cc34' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1326.846554' y='321.726415'>130.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1328.846554' y='331.175234'>0.99</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1331.346554' y='340.624053'>0.5</text>
+      </g>
+      <g id='Grid Resilience\Bus 09.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='749.299927 395.131925, 791.524337 395.131925, 791.524337 363.005940, 749.299927 363.005940' stroke='#00c722' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='757.912132' y='373.399641'>342.7</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='760.412132' y='382.848460'>0.99</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='761.412132' y='392.297279'>-2.2</text>
+      </g>
+      <g id='Grid Resilience\Bus 08.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='749.299927 705.171282, 791.524337 705.171282, 791.524337 673.045298, 749.299927 673.045298' stroke='#6ad92a' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='757.912132' y='683.438999'>352.2</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='760.912132' y='692.887818'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='763.412132' y='702.336637'>1.8</text>
+      </g>
+      <g id='Grid Resilience\Bus 07.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='775.137850 1015.210640, 817.362259 1015.210640, 817.362259 983.084656, 775.137850 983.084656' stroke='#35cc15' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='783.750054' y='993.478357'>348.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='787.250054' y='1002.927176'>1.01</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='787.250054' y='1012.375994'>-1.3</text>
+      </g>
+      <g id='Grid Resilience\Bus 06.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='310.055138 1015.210640, 352.279547 1015.210640, 352.279547 983.084656, 310.055138 983.084656' stroke='#87e036' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='319.167343' y='993.478357'>354.1</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='321.667343' y='1002.927176'>1.03</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='322.167343' y='1012.375994'>-0.2</text>
+      </g>
+      <g id='Grid Resilience\Bus 05.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='310.055138 705.171282, 352.279547 705.171282, 352.279547 673.045298, 310.055138 673.045298' stroke='#23c80e' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='318.167343' y='683.438999'>347.4</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='322.167343' y='692.887818'>1.01</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='322.167343' y='702.336637'>-4.2</text>
+      </g>
+      <g id='Grid Resilience\Bus 04.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='310.055138 395.131925, 352.279547 395.131925, 352.279547 363.005940, 310.055138 363.005940' stroke='#62d727' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='318.667343' y='373.399641'>351.6</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='321.667343' y='382.848460'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='322.167343' y='392.297279'>-1.8</text>
+      </g>
+      <g id='Grid Resilience\Bus 03.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='77.513784 1015.210640, 119.738193 1015.210640, 119.738193 983.084656, 77.513784 983.084656' stroke='#65d828' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='86.125988' y='993.478357'>351.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='89.125988' y='1002.927176'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='91.625988' y='1012.375994'>1.9</text>
+      </g>
+      <g id='Grid Resilience\Bus 02.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='1085.192992 705.171282, 1127.417402 705.171282, 1127.417402 673.045298, 1085.192992 673.045298' stroke='#65d828' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1093.805197' y='683.438999'>351.9</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1096.805197' y='692.887818'>1.02</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='1099.305197' y='702.336637'>6.1</text>
+      </g>
+      <g id='Grid Resilience\Bus 01.ElmTerm::ResultBox 1'>
+        <polygon fill='#ffffff' points='77.513784 395.131925, 119.738193 395.131925, 119.738193 363.005940, 77.513784 363.005940' stroke='#98e53d' stroke-width='1.000000' />
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='86.125988' y='373.399641'>355.3</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='89.125988' y='382.848460'>1.03</text>
+        <text fill='#000000' font-family='Arial' font-size='9.448819' text-anchor='start' x='91.125988' y='392.297279'>0.0</text>
+      </g>
+    </g>
+  </g>
+
+</svg>

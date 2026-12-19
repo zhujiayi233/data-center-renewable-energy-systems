@@ -1,5 +1,13 @@
 # 100 MW 光伏与 50 MW / 200 MWh 储能并网研究
 
+**[光储并网韧性研究 · 中文](grid-resilience/README.md) · [Grid Resilience · English](grid-resilience/README.en.md)**　|　[下载新版 PowerFactory 工程](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/grid-resilience/GridResilience_132kV.pfd) · [中英双语交互报告](grid-resilience/report.html)
+
+新版包含 13 个工况、3 组 RMS 动态仿真和 5 种运行方式下的 65 项单支路退出筛查。A 回退出后，充电 30 MW 将 B 回负载率从 127.2% 降到 87.8%。从 80% 电量开始，41 分 40 秒后就需要其他措施。新版对比了只停充、转为光伏限发和控制失效三种结果。
+
+![断线后三秒与电池到达上限后的两小时对比](grid-resilience/results/response.svg)
+
+## 初版 PowerFactory 工程与 MATLAB 研究
+
 **[English technical report](STUDY.en.md)** · [Daily results](results/summary.csv) · [N−1 results](results/outages.csv)
 
 **[PowerFactory 2024 工程与复算指南](powerfactory/README.md)** · [下载 PFD](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/powerfactory/PV100_BESS50_200_132kV.pfd) · [12 个工况结果](powerfactory/results/cases.csv)

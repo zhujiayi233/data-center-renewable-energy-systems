@@ -11,3 +11,5 @@
 /powerfactory/data/** linguist-generated=true
 /report.html linguist-generated=true
 /results/** linguist-generated=true
+/grid-resilience/results/** linguist-generated=true
+/grid-resilience/report.html linguist-generated=true
