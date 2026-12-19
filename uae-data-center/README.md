@@ -1,6 +1,6 @@
 # Data Center Grid System for UAE
 
-**English** · [简体中文](README.zh-CN.md)　|　[Download PowerFactory 2024 project](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/uae-data-center/Data_Center_Grid_System_for_UAE.pfd) · [Storage calculator and dispatch report](report.html) · [Case results](results/cases.csv)
+**English** · [简体中文](README.zh-CN.md)　|　[Download PowerFactory 2024 project](https://github.com/zhujiayi233/data-center-renewable-energy-systems/raw/refs/heads/main/uae-data-center/Data_Center_Grid_System_for_UAE.pfd) · [Storage calculator and dispatch report](report.html) · [Case results](results/cases.csv)
 
 This is a custom 12-bus system with four buses at 400 kV, two at 132 kV and six at 33 kV. It is not an IEEE benchmark test case.
 

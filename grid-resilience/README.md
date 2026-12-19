@@ -1,6 +1,6 @@
 # 光储并网韧性研究 · 132 kV
 
-**简体中文** · [English](README.en.md)　|　[下载 PowerFactory 2024 工程](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/grid-resilience/GridResilience_132kV.pfd) · [离线交互报告](report.html) · [全部工况读数](results/cases.csv)
+**简体中文** · [English](README.en.md)　|　[下载 PowerFactory 2024 工程](https://github.com/zhujiayi233/data-center-renewable-energy-systems/raw/refs/heads/main/grid-resilience/GridResilience_132kV.pfd) · [离线交互报告](report.html) · [全部工况读数](results/cases.csv)
 
 **失去一回送出线路后，电池能缓解多久的过载？** 本算例中，100 MW 光伏满发时一回退出，另一回电流负载率达到 **127.2%**。让电池充电 30 MW，负载率降到 **87.8%**。若电池初始荷电状态为 80%，只能这样充 **41 分 40 秒**。达到 90% 上限后，光伏限发可以接替储能，避免持续过载。
 

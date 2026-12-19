@@ -1,6 +1,6 @@
 # PV and battery grid resilience · 132 kV
 
-[简体中文](README.md) · **English**　|　[Download the PowerFactory 2024 project](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/grid-resilience/GridResilience_132kV.pfd) · [Offline explorer](report.html) · [Case results](results/cases.csv)
+[简体中文](README.md) · **English**　|　[Download the PowerFactory 2024 project](https://github.com/zhujiayi233/data-center-renewable-energy-systems/raw/refs/heads/main/grid-resilience/GridResilience_132kV.pfd) · [Offline explorer](report.html) · [Case results](results/cases.csv)
 
 **How long can storage relieve an overload after a circuit outage?** At 100 MW of PV output, losing one export circuit raises the remaining circuit to **127.2%** of rated current. Charging the battery at 30 MW reduces loading to **87.8%**. Starting at 80% state of charge (SOC), the battery has **41 min 40 s** of headroom at that rate. At the 90% operating ceiling, PV curtailment can take over.
 

@@ -1,6 +1,6 @@
 # Data Center Grid System for UAE
 
-[English](README.md) · **简体中文**　|　[下载 PowerFactory 2024 工程](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/uae-data-center/Data_Center_Grid_System_for_UAE.pfd) · [英文储能选型计算器](report.html) · [工况结果](results/cases.csv)
+[English](README.md) · **简体中文**　|　[下载 PowerFactory 2024 工程](https://github.com/zhujiayi233/data-center-renewable-energy-systems/raw/refs/heads/main/uae-data-center/Data_Center_Grid_System_for_UAE.pfd) · [英文储能选型计算器](report.html) · [工况结果](results/cases.csv)
 
 本项目为自建的 12 母线系统，含 4 条 400 kV 母线、2 条 132 kV 母线和 6 条 33 kV 母线，不属于 IEEE 标准测试算例。
 

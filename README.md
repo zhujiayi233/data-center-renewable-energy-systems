@@ -1,20 +1,30 @@
-# 100 MW 光伏与 50 MW / 200 MWh 储能并网研究
+# Data Center Power & Renewable Energy Systems
 
-**[Data Center Grid System for UAE · English](uae-data-center/README.md) · [阿联酋双园区电网 · 中文](uae-data-center/README.zh-CN.md)**　|　[下载 UAE 工程](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/uae-data-center/Data_Center_Grid_System_for_UAE.pfd) · [储能选型计算器](uae-data-center/report.html)
+How much battery storage can two **1 GW data centers** use for peak shaving while keeping enough energy for a grid outage? Explore this question in **DIgSILENT PowerFactory** and compare solar PV and battery dispatch in a separate **MATLAB** grid connection study.
 
-独立的 400/132/33 kV 合成算例，模拟两座各 1 GW 的数据中心。每座包含三组光伏、两台燃机、柴油备用机群和四组储能。通过 15 个工况、20 项单支路退出和 4 条全天曲线，比较削峰、失电备用及低光照日补电策略。
+## UAE data centers · 400/132/33 kV
 
-**[光储并网韧性研究 · 中文](grid-resilience/README.md) · [Grid Resilience · English](grid-resilience/README.en.md)**　|　[下载新版 PowerFactory 工程](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/grid-resilience/GridResilience_132kV.pfd) · [中英双语交互报告](grid-resilience/report.html)
+**[Data Center Grid System for UAE · English](uae-data-center/README.md) · [阿联酋双园区电网 · 中文](uae-data-center/README.zh-CN.md)**　|　[下载 UAE 工程](https://github.com/zhujiayi233/data-center-renewable-energy-systems/raw/refs/heads/main/uae-data-center/Data_Center_Grid_System_for_UAE.pfd) · [储能选型计算器](uae-data-center/report.html)
+
+In the [simulated evening peak](uae-data-center/results/cases.csv), discharging **270 MW** of battery power per campus cut grid imports from **502 MW to 231 MW** per site. The [daily profiles](uae-data-center/results/day_summary.csv) show why recharging too late can create a new peak.
+
+两座各 1 GW 的模拟园区共用 400 kV 环网。每座配置光伏、燃机、柴油备用机组和四组储能。通过 15 个工况、20 项单支路退出和 4 条全天曲线，比较削峰、失电备用及低光照日补电策略。
+
+![Grid import and battery state of charge under three recharge schedules](uae-data-center/results/dispatch.svg)
+
+## Grid resilience · 132 kV
+
+**[光储并网韧性研究 · 中文](grid-resilience/README.md) · [Grid Resilience · English](grid-resilience/README.en.md)**　|　[下载新版 PowerFactory 工程](https://github.com/zhujiayi233/data-center-renewable-energy-systems/raw/refs/heads/main/grid-resilience/GridResilience_132kV.pfd) · [中英双语交互报告](grid-resilience/report.html)
 
 新版包含 13 个工况、3 组 RMS 动态仿真和 5 种运行方式下的 65 项单支路退出筛查。A 回退出后，充电 30 MW 将 B 回负载率从 127.2% 降到 87.8%。从 80% 电量开始，41 分 40 秒后就需要其他措施。新版对比了只停充、转为光伏限发和控制失效三种结果。
 
 ![断线后三秒与电池到达上限后的两小时对比](grid-resilience/results/response.svg)
 
-## 初版 PowerFactory 工程与 MATLAB 研究
+## 100 MW solar PV and 50 MW / 200 MWh battery storage · 光储并网研究
 
 **[English technical report](STUDY.en.md)** · [Daily results](results/summary.csv) · [N−1 results](results/outages.csv)
 
-**[PowerFactory 2024 工程与复算指南](powerfactory/README.md)** · [下载 PFD](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/powerfactory/PV100_BESS50_200_132kV.pfd) · [12 个工况结果](powerfactory/results/cases.csv)
+**[PowerFactory 2024 工程与复算指南](powerfactory/README.md)** · [下载 PFD](https://github.com/zhujiayi233/data-center-renewable-energy-systems/raw/refs/heads/main/powerfactory/PV100_BESS50_200_132kV.pfd) · [12 个工况结果](powerfactory/results/cases.csv)
 
 The [PowerFactory model](powerfactory/) includes 12 study cases and three 24-hour dispatch runs. With circuit A out of service, charging at 30 MW reduces circuit B's current loading from 127.2% to 87.8%. The [cross-check](powerfactory/results/crosscheck.csv) uses the same MVA-based loading measure as MATLAB for nine matching cases.
 

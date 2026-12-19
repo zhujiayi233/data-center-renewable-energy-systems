@@ -1,6 +1,6 @@
 # PowerFactory 2024 光储并网算例
 
-[下载 PowerFactory 工程](https://github.com/zhujiayi233/pv-bess-grid/raw/refs/heads/main/powerfactory/PV100_BESS50_200_132kV.pfd) · [12 个工况结果](results/cases.csv) · [晴天电量对比](results/sunny_summary.csv) · [复算记录](results/verification.txt)
+[下载 PowerFactory 工程](https://github.com/zhujiayi233/data-center-renewable-energy-systems/raw/refs/heads/main/powerfactory/PV100_BESS50_200_132kV.pfd) · [12 个工况结果](results/cases.csv) · [晴天电量对比](results/sunny_summary.csv) · [复算记录](results/verification.txt)
 
 This 12-bus PowerFactory 2024 model connects 100 MW of solar and a 50 MW / 200 MWh battery to a 132 kV grid. Import the [PFD](PV100_BESS50_200_132kV.pfd), then right-click a study case and select **Activate**. Run **Load Flow Calculation → Execute**. Compare cases 06 and 07 for line loading, 07 and 10 for voltage control, and 11 and 12 for local shunt compensation.
 
